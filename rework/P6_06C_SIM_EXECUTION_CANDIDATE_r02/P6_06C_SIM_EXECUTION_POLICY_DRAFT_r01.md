@@ -1,0 +1,26 @@
+# Paper 6 — 06C-SIM proposed prediction interface and allocation
+
+Status: PROPOSED FOR REVIEW — HOLD SCIENTIFIC FITS. Extends the paired comparator design r02 without altering any 06B files or results.
+
+## Technical evidence
+
+The CoxRTL full-adapter technical review SHA256 is `3ef8d18fd32e0339f9c329fb2d716ffe13f7c5c8f5d1197ec6caab1f08d99b6b`. All 100 runs returned finite coefficients and scores; 12 of 40 author-weighted runs were uncertified by the density KKT criterion; both certified modes passed in all 20 cells. Four source files and 47 manifest entries match, and 200 arrays match the recorded per-array hashes. No performance metrics or scientific roots were used. The original and certified fits agree bitwise when their weights are the same in this technical set (14/20 for each access mode); the other six differ. This is implementation readiness evidence, not predictive effectiveness.
+
+## Proposed allocation
+
+Use all 20 planned cells, 250 draws per cell for every eligible method, including POTL if the compute budget is accepted before scientific fits. Reuse indices 0–249 in each old cell, selected by index rather than outcome or model performance, and use 250 new roots per new R0 cell. The 4500 reused draws are result-informed paired extensions, not independent confirmation. The proposed seed registry is generated from the exact old registry and new disjoint bands. It is not a freeze; a complete seed namespace audit, including bootstrap and all known internal offsets, is required before approval. New covariate-shift stress experiments are separate future protocols, not added to the primary 20-cell analysis after result access. TransSurv remains unavailable until verified implementation capture and technical validation.
+
+## Prediction interface and comparison
+
+Primary 06C contrast remains M4 versus the original tuned M0 in R2/29. The historical M0/M1/M2 scores in reused draws come from the locked 06B predictions, not replacement fits. Regeneration must verify original generator digest and identical test-row IDs and outcomes. Reconstructing the frozen source network for new M3/M4 fits must reproduce the recorded source state digest and locked source scores; verify the target feature mapping, folds, and original tuned baseline identity; do not silently replace failed original scores. For new R0 roots all eight 06B methods are fit under their existing algorithm. M3 has a free unpenalized source-score coefficient (penalized variant separate). The M4 utility gate uses the original proposed nested validation likelihood and threshold, with the actual choice and evidence recorded. All fits and model selection are confined to permitted training information; transductive CoxRTL explicitly uses test X, no test outcome. Compare inductive approaches as the main access stratum; transductive approaches separately.
+
+Report CoxTL-naive separately from CoxTL-LGD. Preserve both CoxRTL-Author and CoxRTL-Certified; use the same author weighted Cox stages, and only replace the density optimizer in the latter. Retain as-returned finite original-author predictions together with explicit flags for uncertified density, and report both as-returned predictive performance and numerically certified-only subsets with denominators; do not count them as certified fits or silently discard them. A strict certified result is distinct from ordinary return availability. Both author and certified models are meaningful comparisons. Record algorithm and numerical failures separately from infrastructure interruptions. POTL is the author's Cox specialization with full 32-candidate tuning and convergence observers. Do not insert a ridge penalty or substitute another method after a failed POTL or CoxTL-LGD fit. Conditional paired contrasts for successful fits and full planned-grid availability are both needed. The reference baseline remains original tuned M0; expanded ridge is sensitivity. A failed fit is not a C-index of zero. The M4 fallback is part of its prespecified policy, not an author-method fallback.
+
+## Scientific execution requirements still open
+
+- Complete Mac technical prediction-interface review; the current local Linux run is Python-only.
+- Freeze exact adapter code hashes, original vendor commits, dependency versions, seeds, method labels, primary and descriptive contrasts, missingness/completeness thresholds, evaluation contract and aggregation.
+- For long runs, implement immutable per-draw/method receipts, resumable execution with explicit interruption states, no replacement of completed or failed draws based on performance, and independently verify the full prediction lock before any scientific metric is opened.
+- Use official Uno C with the existing 06B horizon/IPCW convention; new R0 draws evaluated by the same function. Separate later evaluation with pairwise common support and predeclared bootstrap, including primary interval and uncertainty for failures. Report gate choice/coverage and conditional/unconditional harm, not just accuracy among successful fits. No absolute-risk/IBS/calibration claim from linear risk scores alone.
+
+This technical package does NOT implement scientific fit, scientific resume, or evaluate modes. Its compact technical receipts and registry are inputs to subsequent execution assembly. No claims of superiority over SOTA are supported yet.

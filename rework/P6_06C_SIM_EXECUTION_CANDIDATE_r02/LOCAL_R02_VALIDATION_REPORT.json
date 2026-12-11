@@ -1,0 +1,59 @@
+{
+  "source": "actual r02 local Linux code/fixtures; no Mac R execution",
+  "input_r01_review_sha256": "c70bf2588aa972310b2b38963c6f9e314fb00252ceb121a23fa22126eeb8cd3e",
+  "input_manifest_entries_verified": 3,
+  "input_bundle_entries_matched": 16,
+  "proposed_registry_rows": 5000,
+  "exact_old_registry_matches": 4500,
+  "new_roots": 500,
+  "bootstrap_plan_matches_mac": true,
+  "seed_audit_matches_mac": true,
+  "old_reference_rows_validated": 4500,
+  "local_checkpoint_tests": 9,
+  "technical_python_replay": [
+    {
+      "technical_cell": 1,
+      "prediction_count": 12,
+      "reuse_all_bit_exact": true,
+      "old_baseline_refit_forbidden": true,
+      "matches_Mac_joint_review": false,
+      "warning_types": 0
+    },
+    {
+      "technical_cell": 19,
+      "prediction_count": 12,
+      "reuse_all_bit_exact": true,
+      "old_baseline_refit_forbidden": true,
+      "matches_Mac_joint_review": false,
+      "warning_types": 0
+    }
+  ],
+  "local_metric_tests": {
+    "analytic": 18,
+    "registry_analysis": 6,
+    "official_reference": 0
+  },
+  "new_analysis_tests": [
+    "perfect/tied-orientation fixture",
+    "primary paired CI and missingness",
+    "certification subset",
+    "completeness threshold"
+  ],
+  "final_reporting_tests": [
+    "old metric reference match",
+    "old reference change rejected",
+    "gate missingness and harm bounds",
+    "method failure accounting"
+  ],
+  "bridge_parser_tests": 4,
+  "vendor_files_match_parent": true,
+  "POTL_observer_hash_match": true,
+  "scientific_seeds_used": 0,
+  "new_scientific_metrics_computed": false,
+  "limitations": [
+    "Rscript and scikit-survival unavailable locally",
+    "Production R replay and official reference metric tests must pass on Mac",
+    "Locked original arrays remain on Mac; 4500-row new score comparison is deferred to the frozen evaluation",
+    "No claim of predictive superiority"
+  ]
+}
