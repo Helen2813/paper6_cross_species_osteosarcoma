@@ -1,0 +1,15 @@
+test_all_nine_target_planned_slots (test_p6_clinical_runner_r06.R06Tests.test_all_nine_target_planned_slots) ... ok
+test_atomic_interrupted_checkpoint (test_p6_clinical_runner_r06.R06Tests.test_atomic_interrupted_checkpoint) ... ok
+test_binding_failure_not_model_failure (test_p6_clinical_runner_r06.R06Tests.test_binding_failure_not_model_failure) ... ok
+test_existing_two_blocks_and_source_models (test_p6_clinical_runner_r06.R06Tests.test_existing_two_blocks_and_source_models) ... ok
+test_incomplete_and_extra_roster (test_p6_clinical_runner_r06.R06Tests.test_incomplete_and_extra_roster) ... ok
+test_partial_evaluation_forbidden (test_p6_clinical_runner_r06.R06Tests.test_partial_evaluation_forbidden) ... ok
+test_registry_full_all_five_budgets (test_p6_clinical_runner_r06.R06Tests.test_registry_full_all_five_budgets) ... ok
+test_structural_budget_explicit_unavailable (test_p6_clinical_runner_r06.R06Tests.test_structural_budget_explicit_unavailable) ... ok
+test_tampered_receipt_rejected (test_p6_clinical_runner_r06.R06Tests.test_tampered_receipt_rejected) ... ok
+test_unique_seeds (test_p6_clinical_runner_r06.R06Tests.test_unique_seeds) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.337s
+
+OK

@@ -1,0 +1,56 @@
+{
+  "IBS": "PENDING",
+  "block_receipt_sha256": {
+    "R00_F00_B010": "9309ad4e2751bfef93b035fe6b7a77991761a8d616e1de105bfc3b6324f4b735",
+    "R00_F00_B020": "2dff16da10a88c3a37bbc94223a23a026bd0ff63eab089900e21bbbda65cfb43"
+  },
+  "clinical_authorization": false,
+  "completed_blocks": [
+    {
+      "block": "R00_F00_B010",
+      "complete_predictions": 64,
+      "elapsed_seconds": 9.815306665000207,
+      "generalization_captured": 64,
+      "inner_captured": 64,
+      "planned": 64
+    },
+    {
+      "block": "R00_F00_B020",
+      "complete_predictions": 64,
+      "elapsed_seconds": 11.85519272900001,
+      "generalization_captured": 64,
+      "inner_captured": 64,
+      "planned": 64
+    }
+  ],
+  "failures": 0,
+  "fixture_freeze_sha256": "f84b2ca2aa41f35d97bba33fae062b1cce369631e6cd4cdf97e6c870cebadbe0",
+  "fixture_source_bank_sha256": "f6742955ba214c22c2e7ba41a34508c9f0af29b1dce206b0a122fb9ecfa32937",
+  "master_prediction_lock_exists": false,
+  "new_tests": 10,
+  "notes": "Full grid planning includes structurally unavailable slots. Only two synthetic blocks fitted. Separate copied-fixture test retained 64 unavailable receipts for budget 150; not added to original pilot. Source bank replay fits source networks deterministically again on restart; completed target blocks are not refit.",
+  "null_source_models": 60,
+  "observed_source_models": 3,
+  "official_evaluation_performed": false,
+  "parent_r05_sha256": "25e7c48e72683705e69c8cd92caed988e0d9149a997fe4eeb69a8c00032154df",
+  "passed": 129,
+  "planned_all_nine_targets_one_regime": {
+    "all_arm_slots": 170250,
+    "blocks": 2250,
+    "ensemble_slots": 2250,
+    "null_slots": 160000,
+    "single_slots": 8000
+  },
+  "planned_blocks": 250,
+  "planned_tasks": 16000,
+  "previous_members": 397,
+  "regime": "R2",
+  "regression_tests": 132,
+  "resume_attempt": "INTERRUPTED_BY_EXECUTION_LIMIT_AFTER_SECOND_COMMITTED_BLOCK",
+  "resume_hash_check": "PASS_FIRST_BLOCK_ALL_FILES",
+  "skipped_official_reference": 3,
+  "source_cv_successful_folds": 15,
+  "status": "PASS_PARTIAL_SYNTHETIC_RUNNER_AND_RESUME_HOLD_FULL_GRID_OFFICIAL_EVAL",
+  "structurally_feasible_blocks": 200,
+  "target": "PAN1"
+}
