@@ -1,0 +1,3 @@
+# Additive R07 update
+
+Parent full archive SHA256 `0889f47ba8c66035073b0331f8b9161c23897f67290d4044b505dc2bf828c03c`. Requires the R05 snapshot and R06 add-on already saved; do not overwrite either. Reconstruct in a NEW directory from the full R06 archive (or assemble it from R05 and R06 per their readme) and overlay the new files with `r07/` and `R07_PILOT_PAN1_R2/`, plus `R07_SHA256SUMS.txt`; verify the complete manifest. Exclude Git-only README and ADDON_SHA256SUMS from the standalone assembly. Includes only new source code, tests and generated synthetic records. No clinical data. R07 remains a technical candidate.

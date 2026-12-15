@@ -1,0 +1,19 @@
+test_01_exact_legacy_record (__main__.CacheTests.test_01_exact_legacy_record) ... ok
+test_02_six_ridge_fits_then_no_refit (__main__.CacheTests.test_02_six_ridge_fits_then_no_refit) ... ok
+test_03_mutated_training_X_rejected (__main__.CacheTests.test_03_mutated_training_X_rejected) ... ok
+test_04_mutated_training_time_rejected (__main__.CacheTests.test_04_mutated_training_time_rejected) ... ok
+test_05_other_block_rejected (__main__.CacheTests.test_05_other_block_rejected) ... ok
+test_06_mutated_cache_rejected (__main__.CacheTests.test_06_mutated_cache_rejected) ... ok
+test_07_outer_outcome_digest_does_not_affect_learner (__main__.CacheTests.test_07_outer_outcome_digest_does_not_affect_learner) ... ok
+test_08_source_gate_binding_rejected (__main__.CacheTests.test_08_source_gate_binding_rejected) ... ok
+test_09_no_mutable_result_alias (__main__.CacheTests.test_09_no_mutable_result_alias) ... ok
+test_10_complete_record_equivalence_two_blocks (__main__.Integration.test_10_complete_record_equivalence_two_blocks) ... ok
+test_11_verify_and_no_partial_evaluation (__main__.Integration.test_11_verify_and_no_partial_evaluation) ... ok
+test_12_old_code_binding_unchanged (__main__.Integration.test_12_old_code_binding_unchanged) ... ok
+test_13_explicit_infeasible_budget_no_fit (__main__.Integration.test_13_explicit_infeasible_budget_no_fit) ... ok
+test_14_cache_tamper_checkpoint_rejected (__main__.Integration.test_14_cache_tamper_checkpoint_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.597s
+
+OK

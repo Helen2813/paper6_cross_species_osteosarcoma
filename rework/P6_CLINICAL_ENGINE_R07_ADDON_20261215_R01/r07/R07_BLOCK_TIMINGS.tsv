@@ -1,0 +1,3 @@
+block	r06_seconds	r07_seconds	ratio	identical_prediction_receipts	identical_inner_records	identical_generalization_records
+R00_F00_B010	9.815306665000207	2.921775859999798	3.35936332398916	64	64	64
+R00_F00_B020	11.85519272900001	3.1275837459998	3.790527669854685	64	64	64
