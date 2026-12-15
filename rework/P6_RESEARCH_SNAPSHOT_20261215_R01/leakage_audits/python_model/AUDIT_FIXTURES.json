@@ -1,0 +1,42 @@
+{
+  "status": "PASS_ARTIFICIAL_PYTHON_ISOLATION_FIXTURES",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "torch": "2.10.0+cpu",
+  "cases": [
+    {
+      "events": 10,
+      "target_n": 17,
+      "methods": 12,
+      "test_outcome_mutation": "PASS_BIT_EXACT_PREDICTIONS_AND_DECISIONS",
+      "other_test_X_mutation": "PASS_FIXED_ROW_AND_DECISIONS",
+      "fixed_row_max_abs_difference": 0.0,
+      "preprocessing": "PASS",
+      "seconds": 4.09
+    },
+    {
+      "events": 29,
+      "target_n": 48,
+      "methods": 12,
+      "test_outcome_mutation": "PASS_BIT_EXACT_PREDICTIONS_AND_DECISIONS",
+      "other_test_X_mutation": "PASS_FIXED_ROW_AND_DECISIONS",
+      "fixed_row_max_abs_difference": 0.0,
+      "preprocessing": "PASS",
+      "seconds": 8.32
+    },
+    {
+      "events": 150,
+      "target_n": 250,
+      "methods": 12,
+      "test_outcome_mutation": "PASS_BIT_EXACT_PREDICTIONS_AND_DECISIONS",
+      "other_test_X_mutation": "PASS_FIXED_ROW_AND_DECISIONS",
+      "fixed_row_max_abs_difference": 0.0,
+      "preprocessing": "PASS",
+      "seconds": 11.04
+    }
+  ],
+  "scientific_fits": false,
+  "heldout_metric_computed": false,
+  "security_certification": false
+}

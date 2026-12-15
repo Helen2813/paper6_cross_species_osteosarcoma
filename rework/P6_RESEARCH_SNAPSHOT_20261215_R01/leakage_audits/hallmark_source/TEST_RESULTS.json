@@ -1,0 +1,99 @@
+{
+  "status": "PASS_LIMITED_SYNTHETIC_SOURCE_TRANSFORM_AUDIT",
+  "checks": [
+    {
+      "name": "v1_v2_identical_38_of_39_definitions",
+      "status": "PASS"
+    },
+    {
+      "name": "independent_reference_all_50_modules",
+      "status": "PASS"
+    },
+    {
+      "name": "source_training_scores_zero_mean",
+      "status": "PASS"
+    },
+    {
+      "name": "source_training_scores_unit_sd",
+      "status": "PASS"
+    },
+    {
+      "name": "other_test_samples_mutation_Hallmark",
+      "status": "PASS"
+    },
+    {
+      "name": "single_patient_inference_Hallmark",
+      "status": "PASS"
+    },
+    {
+      "name": "test_row_reordering_Hallmark",
+      "status": "PASS"
+    },
+    {
+      "name": "test_only_variable_genes_not_selected",
+      "status": "PASS"
+    },
+    {
+      "name": "nine_unique_variable_genes_fail",
+      "status": "PASS"
+    },
+    {
+      "name": "gene_transform_training_only_variance",
+      "status": "PASS"
+    },
+    {
+      "name": "other_test_samples_mutation_gene",
+      "status": "PASS"
+    },
+    {
+      "name": "single_patient_inference_gene",
+      "status": "PASS"
+    },
+    {
+      "name": "stratified_fold_indices_disjoint_complete",
+      "status": "PASS"
+    },
+    {
+      "name": "02h_structural_coverage_half_and_minimum",
+      "status": "PASS"
+    },
+    {
+      "name": "02h_deduplicates_gene_symbols_within_GMT",
+      "status": "PASS"
+    },
+    {
+      "name": "04b_rejects_ambiguous_probe_symbols",
+      "status": "PASS"
+    },
+    {
+      "name": "04b_deduplicates_equivalent_symbols",
+      "status": "PASS"
+    },
+    {
+      "name": "04b_alpha_log_median_stronger_tie",
+      "status": "PASS"
+    }
+  ],
+  "edge_case_demonstrations": [
+    {
+      "finding": "duplicate_gene_indices_can_satisfy_minimum",
+      "unique_genes": 1,
+      "counted_indices": 10,
+      "historical_data_affected": "UNKNOWN"
+    },
+    {
+      "finding": "constant_training_module_sd_set_to_one_not_forced_zero_on_test",
+      "training_module_sd_used": 1.0,
+      "test_value": 1.0934979705432408,
+      "historical_data_affected": "UNKNOWN"
+    }
+  ],
+  "input_sha256": "9b153c718815dfb28b0750c939b913c5707cff31e69e694e49f9180dfc4c45c8",
+  "source_sha256": {
+    "02h_audit_module_coverage.py": "d0d012f8ff2fd7e1cb30bf92898779ea23959c523c4002b28a1f4b04585192c8",
+    "03b_run_dog2_source_prognostic_gate.py": "dcf332fed4844c8b5076086be2cbbb411b90f30c342c6d0120fcb361def15115",
+    "03b_run_dog2_source_prognostic_gate_v2.py": "25fbcc633a9ea5b4450165b4667ddaf462ce17b323b8543464bf29d51d14e79d",
+    "04b_freeze_classical_premise_test_implementation.py": "95ea154e9e4e657e27712d23a64f0a20ad4cc0a16c8dbb05e8ad1163ca604c0a"
+  },
+  "scope": "AST extraction only; no source data, Cox model fitting, metrics, or network. Edge cases are synthetic; no evidence of occurrence in historical data."
+}

@@ -1,0 +1,112 @@
+{
+  "status": "PASS_REVIEWED_PYTHON_ISOLATION_FIXTURES_HOLD_SECURITY_AND_GENERALIZATION",
+  "inputs": {
+    "P6_CORE_MODEL_LEAKAGE_AUDIT_SOURCE_20261213_165418_27612_review.zip": "22d682f0a8b0db79f25555d41093db6562de4795c3cd88a45dcf58837b5e9a50",
+    "P6_CORE_PYTHON_CONTINUATION_SOURCE_20261213_165001_27612_review.zip": "bbe0d3e9805914c34080670910ab7ba18b5f12e6cfcebe195aaaf472dd0da51a"
+  },
+  "zip_crc": {
+    "P6_CORE_MODEL_LEAKAGE_AUDIT_SOURCE_20261213_165418_27612_review.zip": true,
+    "P6_CORE_PYTHON_CONTINUATION_SOURCE_20261213_165001_27612_review.zip": true
+  },
+  "source_files": {
+    "scripts/05b_materialize_known_truth_simulation_recipes.py": {
+      "expected": "22e5695eb7774d1478e05a0d771ac269831d8921eb5c7e2bcd372eee7927b516",
+      "actual": "22e5695eb7774d1478e05a0d771ac269831d8921eb5c7e2bcd372eee7927b516",
+      "pass_": true
+    },
+    "scripts/05c_run_closed_synthetic_transfer_model_matrix.py": {
+      "expected": "0028c7965ff953b043927c14901512ead820493db5582a7b3dedbc11e42c4618",
+      "actual": "0028c7965ff953b043927c14901512ead820493db5582a7b3dedbc11e42c4618",
+      "pass_": true
+    },
+    "scripts/05e0_freeze_posthold_controlled_transfer_mechanism.py": {
+      "expected": "028d92ff5b3966e02eff7d8b4f1ad1a6765b9d9fc1a92f5468a1e94cf2c0ffd3",
+      "actual": "028d92ff5b3966e02eff7d8b4f1ad1a6765b9d9fc1a92f5468a1e94cf2c0ffd3",
+      "pass_": true
+    },
+    "rework/P6_06B_SIM_INTEGRATED_TECH_r01.py": {
+      "expected": "b2538c4dae1c79b0fbf3d5baa90811fa8507179b8e442223c553b4e91a281153",
+      "actual": "b2538c4dae1c79b0fbf3d5baa90811fa8507179b8e442223c553b4e91a281153",
+      "pass_": true
+    },
+    "rework/P6_06B_SIM_EXECUTION_CANDIDATE_r01.py": {
+      "expected": "7b64829d86bf12c45557a494d25b1909595d42cf082e9b772dfc6ea337e5b3e6",
+      "actual": "7b64829d86bf12c45557a494d25b1909595d42cf082e9b772dfc6ea337e5b3e6",
+      "pass_": true
+    },
+    "rework/P6_06B_SIM_TECH_PREFLIGHT_r01.py": {
+      "expected": "068695ae87dfaf6e572bb45a672b357b4cd136f1020322371a752ed780de63aa",
+      "actual": "068695ae87dfaf6e572bb45a672b357b4cd136f1020322371a752ed780de63aa",
+      "pass_": true
+    },
+    "rework/P6_06B_SIM_EVAL_CONTRACT_r01.py": {
+      "expected": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+      "actual": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+      "pass_": true
+    },
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_EXECUTION_CANDIDATE_r02.py": {
+      "expected": "5cfc3f9280de861c3c0bf00cdaa57a778a02f8aba5d7dcfb65101167627d60f8",
+      "actual": "5cfc3f9280de861c3c0bf00cdaa57a778a02f8aba5d7dcfb65101167627d60f8",
+      "pass_": true
+    },
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_JOINT_PREDICTION_PREFLIGHT_r01.py": {
+      "expected": "81860f0873c604ea1fcbe7a392f71152dcad0eb1c57dbb5275b91b1460aee9f8",
+      "actual": "81860f0873c604ea1fcbe7a392f71152dcad0eb1c57dbb5275b91b1460aee9f8",
+      "pass_": true
+    },
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_UTILITY_TECH_r01.py": {
+      "expected": "eff21db0e857dcaaa6efed19d40b8ff1430245c67b55dea6cbbfdf6eb4cc6d09",
+      "actual": "eff21db0e857dcaaa6efed19d40b8ff1430245c67b55dea6cbbfdf6eb4cc6d09",
+      "pass_": true
+    }
+  },
+  "package_manifest": {
+    "LOCAL_TECHNICAL_TESTS.json": {
+      "expected": "5a296e2e5c3849f24e4395af6b7b3a69b0238e47c1af537fd78933ed050a70b7",
+      "actual": null,
+      "status": "NOT_EXPORTED"
+    },
+    "P6_06C_SIM_PARTIAL_AUDIT_r01.py": {
+      "expected": "71c3d4bc0e8a87c2e6a08153882a1c87db8051ec2a5af11f52ee3fc7bba2feb1",
+      "actual": "71c3d4bc0e8a87c2e6a08153882a1c87db8051ec2a5af11f52ee3fc7bba2feb1",
+      "status": "PASS"
+    },
+    "P6_06C_SIM_PYTHON_KERNEL_r01.py": {
+      "expected": "7873a0e944fde157f43e3887a09be9340a1fd1836c90a76845c6f194da6b72bb",
+      "actual": "7873a0e944fde157f43e3887a09be9340a1fd1836c90a76845c6f194da6b72bb",
+      "status": "PASS"
+    },
+    "P6_06C_SIM_PYTHON_ONLY_CONTINUATION_r01.py": {
+      "expected": "2f4e8d120e40562b610f63210b6d537d5a6ccc765a8bae0664661c7420acfb58",
+      "actual": "2f4e8d120e40562b610f63210b6d537d5a6ccc765a8bae0664661c7420acfb58",
+      "status": "PASS"
+    },
+    "P6_06C_SIM_SECURITY_CONSTANTS_r01.py": {
+      "expected": "0e4c8e44f993787c8ddc2329e0449d7b5d510e2aca01f4d94c86275ec5567949",
+      "actual": "0e4c8e44f993787c8ddc2329e0449d7b5d510e2aca01f4d94c86275ec5567949",
+      "status": "PASS"
+    },
+    "P6_PROTOCOL_06C_SIM_SECURITY_PARTIAL_COVERAGE_AMENDMENT_r01.md": {
+      "expected": "991df382501989d9ef667af81b76990f163bdedbeb509921793f8955926a688c",
+      "actual": "991df382501989d9ef667af81b76990f163bdedbeb509921793f8955926a688c",
+      "status": "PASS"
+    },
+    "README_RU.md": {
+      "expected": "df24e5e4c378dcf1e9792f0f94fa9cd98fbad801cc121ddc2e9cc6d4e7db9fbd",
+      "actual": "df24e5e4c378dcf1e9792f0f94fa9cd98fbad801cc121ddc2e9cc6d4e7db9fbd",
+      "status": "PASS"
+    }
+  },
+  "ast_equivalence": {
+    "expected_eval_arrays": true,
+    "original_prediction": true,
+    "source_only": true,
+    "python_group": true,
+    "checkpoint": true,
+    "verify_group": true,
+    "gen": true,
+    "gate_record": true,
+    "validate_arrays": true
+  },
+  "scope": "Python new-fit path only, no blocked R or vendor code, no scientific seeds, no scientific model performance, no full actual checkpoint replay, no Mac security certification"
+}

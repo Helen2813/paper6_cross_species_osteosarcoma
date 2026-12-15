@@ -1,0 +1,45 @@
+{
+  "bootstrap_sha256": "b1faaca41eebb82355a5b17a741447b23db1d9864d483dfcc57adebbc917cd95",
+  "completed_group_counts": {
+    "lgd": 3921,
+    "potl": 0,
+    "python": 3922,
+    "rtl": 3921
+  },
+  "freeze_sha256": "7724e82bc78ac872309db425bbdd2fbbd7d27b681c2fdc9f5373c760de9f66d9",
+  "historical_commit": "1c2e84ba087448f894ec43f251ad2b91b10de41b",
+  "historical_inventory_counts": {
+    "R_recorded": 8,
+    "eval": 20,
+    "sim": 18
+  },
+  "metrics_read_or_calculated": false,
+  "new_environment_installed": false,
+  "parent_sha256": {
+    "P6_06C_CLEAN_ENV_RECOVERY_PLAN_R01.md": "11fd89cd00752f3125669f3dae016e0668ecaee42e9099000df4a426052ef444",
+    "P6_06C_SIM_PYTHON_ENV_READONLY_REVIEW_R01_20261213T003053Z_8f0al3ln_review(1).zip": "38cca118314b43d42088ff7ddf0de124caf30108877c369636dcefbc27e584e6",
+    "P6_06C_SIM_SECURITY_PARTIAL_AUDIT_R01_20261212T203125Z_f3mtjnc0_review(1).zip": "e478a0072437a5ba2c6d796da85a20c0eeaf530681f33f78fcc9cb8d2dfd0d91",
+    "P6_CORE_MODEL_LEAKAGE_AUDIT_SOURCE_20261213_165418_27612_review.zip": "22d682f0a8b0db79f25555d41093db6562de4795c3cd88a45dcf58837b5e9a50"
+  },
+  "primary": {
+    "cell": "SIM06_005",
+    "method": "M4_UTILITY_GATE",
+    "minimum_paired": 238,
+    "reference": "M0_TUNED_RIDGE"
+  },
+  "reference_group_count": 144,
+  "registry_sha256": "f5e356a9b0d739ef49253db3b69f170de7b64dddf262ca0b051f37f51c9232ee",
+  "remaining_group_counts": {
+    "lgd": 1079,
+    "potl": 5000,
+    "python": 1078,
+    "rtl": 1079
+  },
+  "replay_roster_count": 48,
+  "repo_sources_matched": 7,
+  "repo_sources_not_provided": 14,
+  "scientific_fits_executed": false,
+  "security_clearance": false,
+  "status": "PASS_FREEZE_BINDING_HOLD_SECURITY_AND_HOST",
+  "vendor_sources_not_provided": 10
+}

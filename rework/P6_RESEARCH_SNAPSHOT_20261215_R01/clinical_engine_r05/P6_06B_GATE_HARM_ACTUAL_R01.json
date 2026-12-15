@@ -1,0 +1,1103 @@
+{
+  "status": "PASS_HISTORICAL_GATE_SUPPORT_AND_HARM_EVIDENCE_ONLY",
+  "evaluation_zip_sha256": "73a4e75f12e31bf60b285ce73db626a3267f47cd3bec1c59353de5e9ec6ac097",
+  "freeze_sha256": "5e2b0e7b6b10444347b1f6be6d4f33e659ef8dd8d41e5378d3adfa8c2d8366a3",
+  "lock_sha256": "c7825e6ebf1566b8a01c8a33e0e5093cd21705c2f068ed0f0d4faae7137f944a",
+  "source_manifest": {
+    "CANDIDATE_BOOTSTRAP_REGISTRY.tsv": "700a8d2eec7fb2ed92aa472416958197019257408ca0e3b0e3e83456f3d88a6f",
+    "CANDIDATE_SEED_REGISTRY.tsv": "674063e41d347828d56c0e6978047570a719dc810dbaa752915a383eb30135f4",
+    "CELLS.json": "3cba522d938fb73c4cf80e15f767614c3fb84f210b3c72495dac5c754d7fbd5a",
+    "CONTRASTS.json": "1afc9ed09e42cdc2042a94ba080536777f134d8dfd19ef6faecfa544a3ac96d9",
+    "EVALUATION_ERRORS.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "EVALUATION_STARTED.json": "5d2b9f2fa56a8e5b33eb42c2e2ad4869c5d743150693a21baddc7edfb51abfad",
+    "FIT_WARNING_COUNTS.json": "7d7511f1429711f65ceeb0e5705feb0da2eeab5fcbe32c1b6d35c7890ebd4767",
+    "FREEZE.json": "5e2b0e7b6b10444347b1f6be6d4f33e659ef8dd8d41e5378d3adfa8c2d8366a3",
+    "P6_06B_SIM_EVAL_RECOVERY_r01.py": "b0230753427484835450bdef3482e92b6b00828e9e9ffb46072ff0521b75d0e4",
+    "PREDICTION_LOCK.json": "c7825e6ebf1566b8a01c8a33e0e5093cd21705c2f068ed0f0d4faae7137f944a",
+    "RECOVERY_RECEIPT.json": "5794f267ec18634bcbf27cb20caf169c1f91ca1b88ad43c832452fcd7da705e9",
+    "RECOVERY_STARTED.json": "a6d50f10320d511bfd450131d7100b732baede0c08fde9ddc6d846d0103dd28a",
+    "REPLICATE_METRICS.jsonl": "8ade3a09a7d9a9cd76a344b4fb5d50f28d9db1a81a2c0d0e74d25bd8af8aea30",
+    "SUMMARY.json": "547db521292617b6fbca5c1b07746a51f261c96d535fef294fd0b252f3bb6f96"
+  },
+  "all_cells": [
+    {
+      "cell": "SIM06_000",
+      "events": 10,
+      "regime": "R0",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 152,
+      "joint_available": 499,
+      "authorized_evaluable": 151,
+      "authorized_rate_planned": 0.304,
+      "authorized_evaluable_rate_planned": 0.302,
+      "expected_auth_eval_50": 15.1,
+      "expected_auth_eval_40": 12.08,
+      "iid_illustrative_prob_at_least10_of50": 0.9622740318640528,
+      "iid_illustrative_prob_at_least10_of40": 0.8114990609922698,
+      "harm_threshold": -0.02,
+      "authorized_harm": 2,
+      "authorized_missing_utility": 1,
+      "P3a": {
+        "known": 151,
+        "harm": 2,
+        "observed": 0.013245033112582781,
+        "full_planned_bounds": [
+          0.013157894736842105,
+          0.019736842105263157
+        ]
+      },
+      "P3b": {
+        "known": 499,
+        "harm": 2,
+        "observed": 0.004008016032064128,
+        "full_planned_bounds": [
+          0.004,
+          0.006
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.004008016032064128
+    },
+    {
+      "cell": "SIM06_001",
+      "events": 10,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 41,
+      "joint_available": 500,
+      "authorized_evaluable": 41,
+      "authorized_rate_planned": 0.082,
+      "authorized_evaluable_rate_planned": 0.082,
+      "expected_auth_eval_50": 4.1000000000000005,
+      "expected_auth_eval_40": 3.2800000000000002,
+      "iid_illustrative_prob_at_least10_of50": 0.006686611663486752,
+      "iid_illustrative_prob_at_least10_of40": 0.001170503821989525,
+      "harm_threshold": -0.02,
+      "authorized_harm": 12,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 41,
+        "harm": 12,
+        "observed": 0.2926829268292683,
+        "full_planned_bounds": [
+          0.2926829268292683,
+          0.2926829268292683
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 12,
+        "observed": 0.024,
+        "full_planned_bounds": [
+          0.024,
+          0.024
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.024
+    },
+    {
+      "cell": "SIM06_002",
+      "events": 10,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 97,
+      "joint_available": 500,
+      "authorized_evaluable": 97,
+      "authorized_rate_planned": 0.194,
+      "authorized_evaluable_rate_planned": 0.194,
+      "expected_auth_eval_50": 9.700000000000001,
+      "expected_auth_eval_40": 7.76,
+      "iid_illustrative_prob_at_least10_of50": 0.5137530723411223,
+      "iid_illustrative_prob_at_least10_of40": 0.2367526930560027,
+      "harm_threshold": -0.02,
+      "authorized_harm": 18,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 97,
+        "harm": 18,
+        "observed": 0.18556701030927836,
+        "full_planned_bounds": [
+          0.18556701030927836,
+          0.18556701030927836
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 18,
+        "observed": 0.036,
+        "full_planned_bounds": [
+          0.036,
+          0.036
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.036
+    },
+    {
+      "cell": "SIM06_003",
+      "events": 10,
+      "regime": "R5",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 174,
+      "joint_available": 500,
+      "authorized_evaluable": 174,
+      "authorized_rate_planned": 0.348,
+      "authorized_evaluable_rate_planned": 0.348,
+      "expected_auth_eval_50": 17.4,
+      "expected_auth_eval_40": 13.919999999999998,
+      "iid_illustrative_prob_at_least10_of50": 0.9927507041862834,
+      "iid_illustrative_prob_at_least10_of40": 0.932236738370706,
+      "harm_threshold": -0.02,
+      "authorized_harm": 5,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 174,
+        "harm": 5,
+        "observed": 0.028735632183908046,
+        "full_planned_bounds": [
+          0.028735632183908046,
+          0.028735632183908046
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 5,
+        "observed": 0.01,
+        "full_planned_bounds": [
+          0.01,
+          0.01
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.01
+    },
+    {
+      "cell": "SIM06_004",
+      "events": 29,
+      "regime": "R0",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 365,
+      "joint_available": 499,
+      "authorized_evaluable": 364,
+      "authorized_rate_planned": 0.73,
+      "authorized_evaluable_rate_planned": 0.728,
+      "expected_auth_eval_50": 36.4,
+      "expected_auth_eval_40": 29.119999999999997,
+      "iid_illustrative_prob_at_least10_of50": 0.9999999999999989,
+      "iid_illustrative_prob_at_least10_of40": 0.9999999999481077,
+      "harm_threshold": -0.02,
+      "authorized_harm": 22,
+      "authorized_missing_utility": 1,
+      "P3a": {
+        "known": 364,
+        "harm": 22,
+        "observed": 0.06043956043956044,
+        "full_planned_bounds": [
+          0.06027397260273973,
+          0.06301369863013699
+        ]
+      },
+      "P3b": {
+        "known": 499,
+        "harm": 22,
+        "observed": 0.04408817635270541,
+        "full_planned_bounds": [
+          0.044,
+          0.046
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.04408817635270541
+    },
+    {
+      "cell": "SIM06_005",
+      "events": 29,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 63,
+      "joint_available": 500,
+      "authorized_evaluable": 63,
+      "authorized_rate_planned": 0.126,
+      "authorized_evaluable_rate_planned": 0.126,
+      "expected_auth_eval_50": 6.3,
+      "expected_auth_eval_40": 5.04,
+      "iid_illustrative_prob_at_least10_of50": 0.09160752085757094,
+      "iid_illustrative_prob_at_least10_of40": 0.023889343077918984,
+      "harm_threshold": -0.02,
+      "authorized_harm": 15,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 63,
+        "harm": 15,
+        "observed": 0.23809523809523808,
+        "full_planned_bounds": [
+          0.23809523809523808,
+          0.23809523809523808
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 15,
+        "observed": 0.03,
+        "full_planned_bounds": [
+          0.03,
+          0.03
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.03
+    },
+    {
+      "cell": "SIM06_006",
+      "events": 29,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 173,
+      "joint_available": 500,
+      "authorized_evaluable": 173,
+      "authorized_rate_planned": 0.346,
+      "authorized_evaluable_rate_planned": 0.346,
+      "expected_auth_eval_50": 17.299999999999997,
+      "expected_auth_eval_40": 13.84,
+      "iid_illustrative_prob_at_least10_of50": 0.9921587782385821,
+      "iid_illustrative_prob_at_least10_of40": 0.9287723136267296,
+      "harm_threshold": -0.02,
+      "authorized_harm": 46,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 173,
+        "harm": 46,
+        "observed": 0.2658959537572254,
+        "full_planned_bounds": [
+          0.2658959537572254,
+          0.2658959537572254
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 46,
+        "observed": 0.092,
+        "full_planned_bounds": [
+          0.092,
+          0.092
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.092
+    },
+    {
+      "cell": "SIM06_007",
+      "events": 29,
+      "regime": "R5",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 371,
+      "joint_available": 500,
+      "authorized_evaluable": 371,
+      "authorized_rate_planned": 0.742,
+      "authorized_evaluable_rate_planned": 0.742,
+      "expected_auth_eval_50": 37.1,
+      "expected_auth_eval_40": 29.68,
+      "iid_illustrative_prob_at_least10_of50": 0.9999999999999999,
+      "iid_illustrative_prob_at_least10_of40": 0.9999999999881226,
+      "harm_threshold": -0.02,
+      "authorized_harm": 35,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 371,
+        "harm": 35,
+        "observed": 0.09433962264150944,
+        "full_planned_bounds": [
+          0.09433962264150944,
+          0.09433962264150944
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 35,
+        "observed": 0.07,
+        "full_planned_bounds": [
+          0.07,
+          0.07
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.07
+    },
+    {
+      "cell": "SIM06_008",
+      "events": 40,
+      "regime": "R0",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 421,
+      "joint_available": 500,
+      "authorized_evaluable": 421,
+      "authorized_rate_planned": 0.842,
+      "authorized_evaluable_rate_planned": 0.842,
+      "expected_auth_eval_50": 42.1,
+      "expected_auth_eval_40": 33.68,
+      "iid_illustrative_prob_at_least10_of50": 1.0,
+      "iid_illustrative_prob_at_least10_of40": 1.0,
+      "harm_threshold": -0.02,
+      "authorized_harm": 38,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 421,
+        "harm": 38,
+        "observed": 0.09026128266033254,
+        "full_planned_bounds": [
+          0.09026128266033254,
+          0.09026128266033254
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 38,
+        "observed": 0.076,
+        "full_planned_bounds": [
+          0.076,
+          0.076
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.076
+    },
+    {
+      "cell": "SIM06_009",
+      "events": 40,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 88,
+      "joint_available": 500,
+      "authorized_evaluable": 88,
+      "authorized_rate_planned": 0.176,
+      "authorized_evaluable_rate_planned": 0.176,
+      "expected_auth_eval_50": 8.799999999999999,
+      "expected_auth_eval_40": 7.039999999999999,
+      "iid_illustrative_prob_at_least10_of50": 0.38316679878649956,
+      "iid_illustrative_prob_at_least10_of40": 0.15323367394769716,
+      "harm_threshold": -0.02,
+      "authorized_harm": 19,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 88,
+        "harm": 19,
+        "observed": 0.2159090909090909,
+        "full_planned_bounds": [
+          0.2159090909090909,
+          0.2159090909090909
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 19,
+        "observed": 0.038,
+        "full_planned_bounds": [
+          0.038,
+          0.038
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.038
+    },
+    {
+      "cell": "SIM06_010",
+      "events": 40,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 217,
+      "joint_available": 499,
+      "authorized_evaluable": 216,
+      "authorized_rate_planned": 0.434,
+      "authorized_evaluable_rate_planned": 0.432,
+      "expected_auth_eval_50": 21.6,
+      "expected_auth_eval_40": 17.28,
+      "iid_illustrative_prob_at_least10_of50": 0.9998477318359454,
+      "iid_illustrative_prob_at_least10_of40": 0.9946885255771257,
+      "harm_threshold": -0.02,
+      "authorized_harm": 84,
+      "authorized_missing_utility": 1,
+      "P3a": {
+        "known": 216,
+        "harm": 84,
+        "observed": 0.3888888888888889,
+        "full_planned_bounds": [
+          0.3870967741935484,
+          0.391705069124424
+        ]
+      },
+      "P3b": {
+        "known": 499,
+        "harm": 84,
+        "observed": 0.1683366733466934,
+        "full_planned_bounds": [
+          0.168,
+          0.17
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.1683366733466934
+    },
+    {
+      "cell": "SIM06_011",
+      "events": 40,
+      "regime": "R5",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 429,
+      "joint_available": 500,
+      "authorized_evaluable": 429,
+      "authorized_rate_planned": 0.858,
+      "authorized_evaluable_rate_planned": 0.858,
+      "expected_auth_eval_50": 42.9,
+      "expected_auth_eval_40": 34.32,
+      "iid_illustrative_prob_at_least10_of50": 1.0,
+      "iid_illustrative_prob_at_least10_of40": 1.0,
+      "harm_threshold": -0.02,
+      "authorized_harm": 47,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 429,
+        "harm": 47,
+        "observed": 0.10955710955710955,
+        "full_planned_bounds": [
+          0.10955710955710955,
+          0.10955710955710955
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 47,
+        "observed": 0.094,
+        "full_planned_bounds": [
+          0.094,
+          0.094
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.094
+    },
+    {
+      "cell": "SIM06_012",
+      "events": 80,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 121,
+      "joint_available": 500,
+      "authorized_evaluable": 121,
+      "authorized_rate_planned": 0.242,
+      "authorized_evaluable_rate_planned": 0.242,
+      "expected_auth_eval_50": 12.1,
+      "expected_auth_eval_40": 9.68,
+      "iid_illustrative_prob_at_least10_of50": 0.8025806433250071,
+      "iid_illustrative_prob_at_least10_of40": 0.513617038340727,
+      "harm_threshold": -0.02,
+      "authorized_harm": 30,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 121,
+        "harm": 30,
+        "observed": 0.24793388429752067,
+        "full_planned_bounds": [
+          0.24793388429752067,
+          0.24793388429752067
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 30,
+        "observed": 0.06,
+        "full_planned_bounds": [
+          0.06,
+          0.06
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.06
+    },
+    {
+      "cell": "SIM06_013",
+      "events": 80,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 353,
+      "joint_available": 500,
+      "authorized_evaluable": 353,
+      "authorized_rate_planned": 0.706,
+      "authorized_evaluable_rate_planned": 0.706,
+      "expected_auth_eval_50": 35.3,
+      "expected_auth_eval_40": 28.24,
+      "iid_illustrative_prob_at_least10_of50": 0.9999999999999809,
+      "iid_illustrative_prob_at_least10_of40": 0.9999999995554079,
+      "harm_threshold": -0.02,
+      "authorized_harm": 221,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 353,
+        "harm": 221,
+        "observed": 0.6260623229461756,
+        "full_planned_bounds": [
+          0.6260623229461756,
+          0.6260623229461756
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 221,
+        "observed": 0.442,
+        "full_planned_bounds": [
+          0.442,
+          0.442
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.442
+    },
+    {
+      "cell": "SIM06_014",
+      "events": 150,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 202,
+      "joint_available": 500,
+      "authorized_evaluable": 202,
+      "authorized_rate_planned": 0.404,
+      "authorized_evaluable_rate_planned": 0.404,
+      "expected_auth_eval_50": 20.200000000000003,
+      "expected_auth_eval_40": 16.16,
+      "iid_illustrative_prob_at_least10_of50": 0.9993746302911569,
+      "iid_illustrative_prob_at_least10_of40": 0.9862874706061019,
+      "harm_threshold": -0.02,
+      "authorized_harm": 79,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 202,
+        "harm": 79,
+        "observed": 0.3910891089108911,
+        "full_planned_bounds": [
+          0.3910891089108911,
+          0.3910891089108911
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 79,
+        "observed": 0.158,
+        "full_planned_bounds": [
+          0.158,
+          0.158
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.158
+    },
+    {
+      "cell": "SIM06_015",
+      "events": 150,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 439,
+      "joint_available": 500,
+      "authorized_evaluable": 439,
+      "authorized_rate_planned": 0.878,
+      "authorized_evaluable_rate_planned": 0.878,
+      "expected_auth_eval_50": 43.9,
+      "expected_auth_eval_40": 35.12,
+      "iid_illustrative_prob_at_least10_of50": 1.0,
+      "iid_illustrative_prob_at_least10_of40": 1.0,
+      "harm_threshold": -0.02,
+      "authorized_harm": 369,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 439,
+        "harm": 369,
+        "observed": 0.8405466970387244,
+        "full_planned_bounds": [
+          0.8405466970387244,
+          0.8405466970387244
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 369,
+        "observed": 0.738,
+        "full_planned_bounds": [
+          0.738,
+          0.738
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.738
+    },
+    {
+      "cell": "SIM06_016",
+      "events": 29,
+      "regime": "NULL_SOURCE_R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 28,
+      "joint_available": 499,
+      "authorized_evaluable": 28,
+      "authorized_rate_planned": 0.056,
+      "authorized_evaluable_rate_planned": 0.056,
+      "expected_auth_eval_50": 2.8000000000000003,
+      "expected_auth_eval_40": 2.24,
+      "iid_illustrative_prob_at_least10_of50": 0.000393371775213539,
+      "iid_illustrative_prob_at_least10_of40": 5.4224598843315866e-05,
+      "harm_threshold": -0.02,
+      "authorized_harm": 17,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 28,
+        "harm": 17,
+        "observed": 0.6071428571428571,
+        "full_planned_bounds": [
+          0.6071428571428571,
+          0.6071428571428571
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 17,
+        "observed": 0.034,
+        "full_planned_bounds": [
+          0.034,
+          0.034
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.03406813627254509
+    },
+    {
+      "cell": "SIM06_017",
+      "events": 150,
+      "regime": "NULL_SOURCE_R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 44,
+      "joint_available": 500,
+      "authorized_evaluable": 44,
+      "authorized_rate_planned": 0.088,
+      "authorized_evaluable_rate_planned": 0.088,
+      "expected_auth_eval_50": 4.3999999999999995,
+      "expected_auth_eval_40": 3.5199999999999996,
+      "iid_illustrative_prob_at_least10_of50": 0.010789623632484618,
+      "iid_illustrative_prob_at_least10_of40": 0.0019954281289548763,
+      "harm_threshold": -0.02,
+      "authorized_harm": 41,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 44,
+        "harm": 41,
+        "observed": 0.9318181818181818,
+        "full_planned_bounds": [
+          0.9318181818181818,
+          0.9318181818181818
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 41,
+        "observed": 0.082,
+        "full_planned_bounds": [
+          0.082,
+          0.082
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.082
+    }
+  ],
+  "primary_10_40": [
+    {
+      "cell": "SIM06_000",
+      "events": 10,
+      "regime": "R0",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 152,
+      "joint_available": 499,
+      "authorized_evaluable": 151,
+      "authorized_rate_planned": 0.304,
+      "authorized_evaluable_rate_planned": 0.302,
+      "expected_auth_eval_50": 15.1,
+      "expected_auth_eval_40": 12.08,
+      "iid_illustrative_prob_at_least10_of50": 0.9622740318640528,
+      "iid_illustrative_prob_at_least10_of40": 0.8114990609922698,
+      "harm_threshold": -0.02,
+      "authorized_harm": 2,
+      "authorized_missing_utility": 1,
+      "P3a": {
+        "known": 151,
+        "harm": 2,
+        "observed": 0.013245033112582781,
+        "full_planned_bounds": [
+          0.013157894736842105,
+          0.019736842105263157
+        ]
+      },
+      "P3b": {
+        "known": 499,
+        "harm": 2,
+        "observed": 0.004008016032064128,
+        "full_planned_bounds": [
+          0.004,
+          0.006
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.004008016032064128
+    },
+    {
+      "cell": "SIM06_001",
+      "events": 10,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 41,
+      "joint_available": 500,
+      "authorized_evaluable": 41,
+      "authorized_rate_planned": 0.082,
+      "authorized_evaluable_rate_planned": 0.082,
+      "expected_auth_eval_50": 4.1000000000000005,
+      "expected_auth_eval_40": 3.2800000000000002,
+      "iid_illustrative_prob_at_least10_of50": 0.006686611663486752,
+      "iid_illustrative_prob_at_least10_of40": 0.001170503821989525,
+      "harm_threshold": -0.02,
+      "authorized_harm": 12,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 41,
+        "harm": 12,
+        "observed": 0.2926829268292683,
+        "full_planned_bounds": [
+          0.2926829268292683,
+          0.2926829268292683
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 12,
+        "observed": 0.024,
+        "full_planned_bounds": [
+          0.024,
+          0.024
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.024
+    },
+    {
+      "cell": "SIM06_002",
+      "events": 10,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 97,
+      "joint_available": 500,
+      "authorized_evaluable": 97,
+      "authorized_rate_planned": 0.194,
+      "authorized_evaluable_rate_planned": 0.194,
+      "expected_auth_eval_50": 9.700000000000001,
+      "expected_auth_eval_40": 7.76,
+      "iid_illustrative_prob_at_least10_of50": 0.5137530723411223,
+      "iid_illustrative_prob_at_least10_of40": 0.2367526930560027,
+      "harm_threshold": -0.02,
+      "authorized_harm": 18,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 97,
+        "harm": 18,
+        "observed": 0.18556701030927836,
+        "full_planned_bounds": [
+          0.18556701030927836,
+          0.18556701030927836
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 18,
+        "observed": 0.036,
+        "full_planned_bounds": [
+          0.036,
+          0.036
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.036
+    },
+    {
+      "cell": "SIM06_003",
+      "events": 10,
+      "regime": "R5",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 174,
+      "joint_available": 500,
+      "authorized_evaluable": 174,
+      "authorized_rate_planned": 0.348,
+      "authorized_evaluable_rate_planned": 0.348,
+      "expected_auth_eval_50": 17.4,
+      "expected_auth_eval_40": 13.919999999999998,
+      "iid_illustrative_prob_at_least10_of50": 0.9927507041862834,
+      "iid_illustrative_prob_at_least10_of40": 0.932236738370706,
+      "harm_threshold": -0.02,
+      "authorized_harm": 5,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 174,
+        "harm": 5,
+        "observed": 0.028735632183908046,
+        "full_planned_bounds": [
+          0.028735632183908046,
+          0.028735632183908046
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 5,
+        "observed": 0.01,
+        "full_planned_bounds": [
+          0.01,
+          0.01
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.01
+    },
+    {
+      "cell": "SIM06_008",
+      "events": 40,
+      "regime": "R0",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 421,
+      "joint_available": 500,
+      "authorized_evaluable": 421,
+      "authorized_rate_planned": 0.842,
+      "authorized_evaluable_rate_planned": 0.842,
+      "expected_auth_eval_50": 42.1,
+      "expected_auth_eval_40": 33.68,
+      "iid_illustrative_prob_at_least10_of50": 1.0,
+      "iid_illustrative_prob_at_least10_of40": 1.0,
+      "harm_threshold": -0.02,
+      "authorized_harm": 38,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 421,
+        "harm": 38,
+        "observed": 0.09026128266033254,
+        "full_planned_bounds": [
+          0.09026128266033254,
+          0.09026128266033254
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 38,
+        "observed": 0.076,
+        "full_planned_bounds": [
+          0.076,
+          0.076
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.076
+    },
+    {
+      "cell": "SIM06_009",
+      "events": 40,
+      "regime": "R2",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 88,
+      "joint_available": 500,
+      "authorized_evaluable": 88,
+      "authorized_rate_planned": 0.176,
+      "authorized_evaluable_rate_planned": 0.176,
+      "expected_auth_eval_50": 8.799999999999999,
+      "expected_auth_eval_40": 7.039999999999999,
+      "iid_illustrative_prob_at_least10_of50": 0.38316679878649956,
+      "iid_illustrative_prob_at_least10_of40": 0.15323367394769716,
+      "harm_threshold": -0.02,
+      "authorized_harm": 19,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 88,
+        "harm": 19,
+        "observed": 0.2159090909090909,
+        "full_planned_bounds": [
+          0.2159090909090909,
+          0.2159090909090909
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 19,
+        "observed": 0.038,
+        "full_planned_bounds": [
+          0.038,
+          0.038
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.038
+    },
+    {
+      "cell": "SIM06_010",
+      "events": 40,
+      "regime": "R4",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 217,
+      "joint_available": 499,
+      "authorized_evaluable": 216,
+      "authorized_rate_planned": 0.434,
+      "authorized_evaluable_rate_planned": 0.432,
+      "expected_auth_eval_50": 21.6,
+      "expected_auth_eval_40": 17.28,
+      "iid_illustrative_prob_at_least10_of50": 0.9998477318359454,
+      "iid_illustrative_prob_at_least10_of40": 0.9946885255771257,
+      "harm_threshold": -0.02,
+      "authorized_harm": 84,
+      "authorized_missing_utility": 1,
+      "P3a": {
+        "known": 216,
+        "harm": 84,
+        "observed": 0.3888888888888889,
+        "full_planned_bounds": [
+          0.3870967741935484,
+          0.391705069124424
+        ]
+      },
+      "P3b": {
+        "known": 499,
+        "harm": 84,
+        "observed": 0.1683366733466934,
+        "full_planned_bounds": [
+          0.168,
+          0.17
+        ]
+      },
+      "common_gate_utility_support": 499,
+      "P3b_common_gate_utility_rate": 0.1683366733466934
+    },
+    {
+      "cell": "SIM06_011",
+      "events": 40,
+      "regime": "R5",
+      "planned": 500,
+      "gate_known": 500,
+      "authorized": 429,
+      "joint_available": 500,
+      "authorized_evaluable": 429,
+      "authorized_rate_planned": 0.858,
+      "authorized_evaluable_rate_planned": 0.858,
+      "expected_auth_eval_50": 42.9,
+      "expected_auth_eval_40": 34.32,
+      "iid_illustrative_prob_at_least10_of50": 1.0,
+      "iid_illustrative_prob_at_least10_of40": 1.0,
+      "harm_threshold": -0.02,
+      "authorized_harm": 47,
+      "authorized_missing_utility": 0,
+      "P3a": {
+        "known": 429,
+        "harm": 47,
+        "observed": 0.10955710955710955,
+        "full_planned_bounds": [
+          0.10955710955710955,
+          0.10955710955710955
+        ]
+      },
+      "P3b": {
+        "known": 500,
+        "harm": 47,
+        "observed": 0.094,
+        "full_planned_bounds": [
+          0.094,
+          0.094
+        ]
+      },
+      "common_gate_utility_support": 500,
+      "P3b_common_gate_utility_rate": 0.094
+    }
+  ],
+  "limitations": "Aggregate diagnostics of already inspected simulations. Historical evaluation uses budget training IPCW; clinical uses whole outer pool. Illustrative IID tails not clinical power, separate simulated cells not paired clinical folds. Conditional and joint observed denominators differ with missingness. No new fits or clinical data.",
+  "contrasts_descriptive": [
+    {
+      "regime": "R0",
+      "low": "SIM06_000",
+      "high": "SIM06_008",
+      "delta_conditional": 0.07701624954774976,
+      "conditional_missingness_bounds": [
+        0.07052444055506937,
+        0.07710338792349043
+      ],
+      "delta_joint": 0.07199198396793587,
+      "joint_missingness_bounds": [
+        0.06999999999999999,
+        0.072
+      ]
+    },
+    {
+      "regime": "R2",
+      "low": "SIM06_001",
+      "high": "SIM06_009",
+      "delta_conditional": -0.07677383592017736,
+      "conditional_missingness_bounds": [
+        -0.07677383592017736,
+        -0.07677383592017736
+      ],
+      "delta_joint": 0.013999999999999999,
+      "joint_missingness_bounds": [
+        0.013999999999999999,
+        0.013999999999999999
+      ]
+    },
+    {
+      "regime": "R4",
+      "low": "SIM06_002",
+      "high": "SIM06_010",
+      "delta_conditional": 0.20332187857961054,
+      "conditional_missingness_bounds": [
+        0.20152976388427002,
+        0.20613805881514563
+      ],
+      "delta_joint": 0.13233667334669338,
+      "joint_missingness_bounds": [
+        0.132,
+        0.134
+      ]
+    },
+    {
+      "regime": "R5",
+      "low": "SIM06_003",
+      "high": "SIM06_011",
+      "delta_conditional": 0.0808214773732015,
+      "conditional_missingness_bounds": [
+        0.0808214773732015,
+        0.0808214773732015
+      ],
+      "delta_joint": 0.084,
+      "joint_missingness_bounds": [
+        0.084,
+        0.084
+      ]
+    }
+  ]
+}

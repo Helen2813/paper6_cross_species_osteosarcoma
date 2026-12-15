@@ -1,0 +1,23 @@
+test_01_positive_scale_matches_univariate_cox (test_p6_clinical_generalization_r03.GeneralizationTests.test_01_positive_scale_matches_univariate_cox) ... ok
+test_02_negative_scale_boundary (test_p6_clinical_generalization_r03.GeneralizationTests.test_02_negative_scale_boundary) ... ok
+test_03_scale_separation_and_constant (test_p6_clinical_generalization_r03.GeneralizationTests.test_03_scale_separation_and_constant) ... ok
+test_04_apparent_bound_to_actual_fit (test_p6_clinical_generalization_r03.GeneralizationTests.test_04_apparent_bound_to_actual_fit) ... ok
+test_05_reject_budget_mutation (test_p6_clinical_generalization_r03.GeneralizationTests.test_05_reject_budget_mutation) ... ok
+test_06_reject_fit_mismatch (test_p6_clinical_generalization_r03.GeneralizationTests.test_06_reject_fit_mismatch) ... ok
+test_07_reject_changed_outer_predictions (test_p6_clinical_generalization_r03.GeneralizationTests.test_07_reject_changed_outer_predictions) ... ok
+test_08_heldout_outcome_mutation (test_p6_clinical_generalization_r03.GeneralizationTests.test_08_heldout_outcome_mutation) ... ok
+test_09_other_test_covariate_mutation (test_p6_clinical_generalization_r03.GeneralizationTests.test_09_other_test_covariate_mutation) ... ok
+test_10_append_only_sidecar_and_tamper (test_p6_clinical_generalization_r03.GeneralizationTests.test_10_append_only_sidecar_and_tamper) ... ok
+test_11_incomplete_sidecar_roster (test_p6_clinical_generalization_r03.GeneralizationTests.test_11_incomplete_sidecar_roster) ... ok
+test_12_metric_common_horizon_mock (test_p6_clinical_generalization_r03.GeneralizationTests.test_12_metric_common_horizon_mock) ... ok
+test_13_unsupported_metric_gap_not_zero (test_p6_clinical_generalization_r03.GeneralizationTests.test_13_unsupported_metric_gap_not_zero) ... ok
+test_14_changed_evaluation_outcome_blocked (test_p6_clinical_generalization_r03.GeneralizationTests.test_14_changed_evaluation_outcome_blocked) ... ok
+test_15_explicit_unavailable_sidecar (test_p6_clinical_generalization_r03.GeneralizationTests.test_15_explicit_unavailable_sidecar) ... ok
+test_16_wrong_scaled_lp_rejected (test_p6_clinical_generalization_r03.GeneralizationTests.test_16_wrong_scaled_lp_rejected) ... ok
+test_17_harm_missing_bounds (test_p6_clinical_generalization_r03.GeneralizationTests.test_17_harm_missing_bounds) ... ok
+test_18_official_reference (test_p6_clinical_generalization_r03.GeneralizationTests.test_18_official_reference) ... skipped 'HOLD: exact scikit-survival 0.23.1 unavailable'
+
+----------------------------------------------------------------------
+Ran 18 tests in 5.271s
+
+OK (skipped=1)

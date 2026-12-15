@@ -1,0 +1,8 @@
+# Compatibility targets only; NOT an approved install lock.
+# Pending host, dependency resolution, artifact hashes and security review.
+ecos==2.0.14
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.5.2
+scikit-survival==0.23.1
+scipy==1.13.1

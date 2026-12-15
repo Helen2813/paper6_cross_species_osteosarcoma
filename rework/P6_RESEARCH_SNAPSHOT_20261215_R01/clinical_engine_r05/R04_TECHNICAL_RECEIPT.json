@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "packages": {
+      "numpy": "2.3.5",
+      "scikit-survival": null,
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cpu"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "threads": {
+      "MKL_NUM_THREADS": 1,
+      "NUMEXPR_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1
+    }
+  },
+  "final_tests": {
+    "failed": 0,
+    "passed": 119,
+    "r04_passed": 22,
+    "r04_skipped_reference": 1,
+    "skipped_reference": 3,
+    "total": 122
+  },
+  "log_sha256": "22e87528fa0399e0931a89d7e3f863ffaec22acfc8e3f487e16856bde7dd0481",
+  "parent_members_byte_equal": 38,
+  "parent_zip_sha256": "be10b58f60c2ab5724854584c4d39d9e56aad6c57d1d46ae5dba452c01d8dd26",
+  "protocol_frozen": false,
+  "scientific_fits": false,
+  "security_clearance": false,
+  "source_sha256": "23899fa1cd7ebd8191ed94f789fca9a6b2fb77f100041e35ee6153e01962fb6b",
+  "status": "PASS_SYNTHETIC_REGRESSION_HOLD_OFFICIAL_REFERENCE_AND_CLINICAL_FITS",
+  "tests_sha256": "2619e500a617bae8fad5337ac77dedbdea1949f01f2939ff29a34e95e2c17c0b"
+}

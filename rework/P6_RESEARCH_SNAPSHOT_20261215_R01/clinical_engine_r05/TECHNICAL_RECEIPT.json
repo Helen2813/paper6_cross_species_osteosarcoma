@@ -1,0 +1,27 @@
+{
+  "clinical_approval": false,
+  "historical_code_reference_sha256": {
+    "rework/P6_06B_SIM_INTEGRATED_TECH_r01.py": "b2538c4dae1c79b0fbf3d5baa90811fa8507179b8e442223c553b4e91a281153",
+    "scripts/05c_run_closed_synthetic_transfer_model_matrix.py": "0028c7965ff953b043927c14901512ead820493db5582a7b3dedbc11e42c4618"
+  },
+  "host_security_clearance": false,
+  "initial_test_suite": {
+    "failed": 1,
+    "failure": "batch-size dependent floating-point accumulation, max absolute difference 4.4408921e-16; corrected fixed summation order; original failure log retained",
+    "passed": 37,
+    "tests": 38
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.10.0+cpu"
+  },
+  "passed_tests": 45,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "real_clinical_fits": 0,
+  "reference_protocol_sha256": "02b0d576e534dceaef57ab64ca8d0b579a1603075109d41f2bc88fa6d2470fdd",
+  "scientific_06c_fits": 0,
+  "scope": "ARTIFICIAL_FIXTURES_ONLY",
+  "threads_in_tests": 1
+}

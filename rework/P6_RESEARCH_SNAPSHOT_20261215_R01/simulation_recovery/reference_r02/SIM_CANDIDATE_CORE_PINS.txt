@@ -1,0 +1,6 @@
+# Compatibility targets only; NOT an approved install lock.
+# Pending host, dependency resolution, artifact hashes and security review.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+torch==2.8.0

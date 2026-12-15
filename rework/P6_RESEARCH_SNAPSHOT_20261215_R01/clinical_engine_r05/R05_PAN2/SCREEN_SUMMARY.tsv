@@ -1,0 +1,13 @@
+regime	target	source	complete_reps_geometry	authorized_10	authorized_40	strict_auth_upper_10	strict_auth_upper_40	gate_unknown	necessary_support_pass
+R0	PAN2	PAN1	10	7	27	7	27	0	False
+R0	PAN2	PAN3	10	2	12	2	12	0	False
+R0	PAN2	PAN4	10	10	37	10	37	0	True
+R2	PAN2	PAN1	10	2	6	2	6	0	False
+R2	PAN2	PAN3	10	3	2	3	2	0	False
+R2	PAN2	PAN4	10	1	1	1	1	0	False
+R4	PAN2	PAN1	10	3	2	3	2	0	False
+R4	PAN2	PAN3	10	4	13	4	13	0	False
+R4	PAN2	PAN4	10	2	6	2	6	0	False
+R5	PAN2	PAN1	10	18	47	18	47	0	True
+R5	PAN2	PAN3	10	9	32	9	32	0	False
+R5	PAN2	PAN4	10	16	50	16	50	0	True

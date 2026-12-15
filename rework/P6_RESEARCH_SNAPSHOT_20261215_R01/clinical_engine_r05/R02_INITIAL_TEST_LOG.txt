@@ -1,0 +1,41 @@
+test_01_historical_hash_and_analytic_fixtures (__main__.Tests.test_01_historical_hash_and_analytic_fixtures) ... ok
+test_02_event_quantile_not_all_time (__main__.Tests.test_02_event_quantile_not_all_time) ... ok
+test_03_cap_at_max_followup (__main__.Tests.test_03_cap_at_max_followup) ... ok
+test_04_primary_pairs_and_ties (__main__.Tests.test_04_primary_pairs_and_ties) ... ok
+test_05_sensitivity_same_geometry (__main__.Tests.test_05_sensitivity_same_geometry) ... ok
+test_06_sensitivity_insufficient_followup (__main__.Tests.test_06_sensitivity_insufficient_followup) ... ok
+test_07_sensitivity_no_rescue (__main__.Tests.test_07_sensitivity_no_rescue) ... ok
+test_08_missing_reference_fails_closed (__main__.Tests.test_08_missing_reference_fails_closed) ... ok
+test_09_wrong_reference_fails_closed (__main__.Tests.test_09_wrong_reference_fails_closed) ... ok
+test_10_immutable_lock (__main__.Tests.test_10_immutable_lock) ... ok
+test_11_tampered_prediction (__main__.Tests.test_11_tampered_prediction) ... ok
+test_12_missing_task (__main__.Tests.test_12_missing_task) ... ok
+test_13_wrong_test_order (__main__.Tests.test_13_wrong_test_order) ... ok
+test_14_wrong_gate_routing (__main__.Tests.test_14_wrong_gate_routing) ... ok
+test_15_wrong_fit_freeze (__main__.Tests.test_15_wrong_fit_freeze) ... ok
+test_16_complete_failure_explicit (__main__.Tests.test_16_complete_failure_explicit) ... ok
+test_17_shared_baseline_drift (__main__.Tests.test_17_shared_baseline_drift) ... ok
+test_18_common_test_pool_drift (__main__.Tests.test_18_common_test_pool_drift) ... ok
+test_19_mutated_outcome_receipt_rejected (__main__.Tests.test_19_mutated_outcome_receipt_rejected) ... ok
+test_20_mocked_official_api_routes_and_checks_tau (__main__.Tests.test_20_mocked_official_api_routes_and_checks_tau) ... ok
+test_21_mocked_reference_mismatch_blocks (__main__.Tests.test_21_mocked_reference_mismatch_blocks) ... ok
+test_22_support_threshold_no_metric (__main__.Tests.test_22_support_threshold_no_metric) ... ok
+test_23_p3_sparse_authorizations (__main__.Tests.test_23_p3_sparse_authorizations) ... ok
+test_24_p3_zero_authorizations_not_zero_conditional (__main__.Tests.test_24_p3_zero_authorizations_not_zero_conditional) ... ok
+test_25_missing_decision_bounds (__main__.Tests.test_25_missing_decision_bounds) ... ok
+test_26_paired_common_repetitions (__main__.Tests.test_26_paired_common_repetitions) ... ok
+test_27_inevaluable_source_not_dropped (__main__.Tests.test_27_inevaluable_source_not_dropped) ... ok
+test_28_direction_denominator (__main__.Tests.test_28_direction_denominator) ... ok
+test_29_p1_direction (__main__.Tests.test_29_p1_direction) ... ok
+test_30_planned_grid_not_silent_drop (__main__.Tests.test_30_planned_grid_not_silent_drop) ... ok
+test_31_baseline_not_counted_by_source (__main__.Tests.test_31_baseline_not_counted_by_source) ... ok
+test_32_06b_counts_synthetic (__main__.Tests.test_32_06b_counts_synthetic) ... ok
+test_33_unpinned_06b_archive_rejected (__main__.Tests.test_33_unpinned_06b_archive_rejected) ... ok
+test_34_binomial_example (__main__.Tests.test_34_binomial_example) ... ok
+test_35_metric_routing (__main__.Tests.test_35_metric_routing) ... ok
+test_36_official_reference_gate (__main__.Tests.test_36_official_reference_gate) ... skipped 'HOLD: scikit-survival 0.23.1 not installed'
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.073s
+
+OK (skipped=1)

@@ -1,0 +1,167 @@
+{
+  "approval": "APPROVE_06C_5000_ALL_METHODS_R02",
+  "bootstrap_sha256": "b1faaca41eebb82355a5b17a741447b23db1d9864d483dfcc57adebbc917cd95",
+  "bundle": {
+    "LOCAL_R02_VALIDATION_REPORT.json": "15d322e70d0f428f93cddd806ece908958b63b768e1e38e9ad41bc412353a994",
+    "P6_06C_SIM_COMPARATOR_ADAPTER_PREFLIGHT_r03.R": "5e898d0249bff2eade899755ee18b40da2e4e0ac1a22f407baa41ae7ddb8aba3",
+    "P6_06C_SIM_COMPARATOR_ADAPTER_PREFLIGHT_r03.py": "99f1d08fe661772238c3df5a70b334a304399b264ef8ad717ab124f531706117",
+    "P6_06C_SIM_COMPARATOR_SMOKE_r01.py": "713543b0a3ef31891fd2b0ac70e9a8a9099ad76bd1bd8516f43a625024179b09",
+    "P6_06C_SIM_COXRTL_DENSITY_CERTIFICATE_r02.py": "9088a11dd17b405d8d60e2f71ea7d5753d737fe5d512061686822e596dbd8f80",
+    "P6_06C_SIM_COXRTL_FULL_ADAPTER_r01.R": "7b2491a804b04acdcf35e6ce69e5029952e0e8618077d9d50b0a9ea412740b1a",
+    "P6_06C_SIM_COXRTL_FULL_ADAPTER_r01.py": "54cbd1034b922b240bfb99e2da7a36afa4f7bce3eec702c38c32e76c098753f1",
+    "P6_06C_SIM_COXTL_POTL_PREDICTION_BRIDGE_r01.R": "0508b28fa8eac852079429d527d0eebefd93e26ae0056b5345555fea63104fd1",
+    "P6_06C_SIM_EXECUTION_CANDIDATE_r02.py": "5cfc3f9280de861c3c0bf00cdaa57a778a02f8aba5d7dcfb65101167627d60f8",
+    "P6_06C_SIM_EXECUTION_POLICY_DRAFT_r01.md": "74a3a93bc4a2c81f0226c399e65651da66212d9bc2d998d15c50a3283a124690",
+    "P6_06C_SIM_JOINT_PREDICTION_PREFLIGHT_r01.py": "81860f0873c604ea1fcbe7a392f71152dcad0eb1c57dbb5275b91b1460aee9f8",
+    "P6_06C_SIM_UTILITY_TECH_r01.py": "eff21db0e857dcaaa6efed19d40b8ff1430245c67b55dea6cbbfdf6eb4cc6d09",
+    "P6_PROTOCOL_06C_SIM_EXECUTION_CANDIDATE_DRAFT_r01.md": "2bc29a001510f35dd610416deb29e50ddcb4286339512ad6bfff9a26d4aaafb7",
+    "P6_PROTOCOL_06C_SIM_EXECUTION_SPEC_r02.md": "1b98d8fc8c3da3d6d0609ebac2e11eaaed1c30f85344d55d28cc15b8dd4d3e7d",
+    "README_EXECUTION_RU.md": "9f763c37199daec9f8a9de9ac16381b5a4e7fe6f5ec25294f30c648d2bf4ecfe",
+    "README_RU.md": "406cf48a84afc7fe7974d4b7bf2d3a3ec3fb93096e80409abf81bf09f0f54e26"
+  },
+  "commit": "1c2e84ba087448f894ec43f251ad2b91b10de41b",
+  "environment": {
+    "R": {
+      "R": "R version 4.6.2 (2026-10-29)",
+      "libPaths": [
+        "/Users/elena/Documents/P6_R_LIBS_06C",
+        "/Users/elena/Documents/P6_R_LIBS_4_6",
+        "/opt/homebrew/lib/R/4.6/site-library",
+        "/opt/homebrew/Cellar/r/4.6.2/lib/R/library"
+      ],
+      "packages": {
+        "Hmisc": "5.3.2",
+        "Rcpp": "1.1.2",
+        "RcppArmadillo": "15.8.0.1",
+        "foreach": "1.5.2",
+        "glmnet": "5.2",
+        "jsonlite": "2.0.0",
+        "rms": "8.3.0",
+        "survival": "3.8.12"
+      },
+      "platform": "aarch64-apple-darwin25.6.0"
+    },
+    "Rscript": "/opt/homebrew/Cellar/r/4.6.2/bin/Rscript",
+    "eval": {
+      "installed": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "ecos": "2.0.14",
+        "joblib": "1.5.3",
+        "numexpr": "2.10.2",
+        "numpy": "2.0.2",
+        "osqp": "1.1.3",
+        "packaging": "26.3",
+        "pandas": "2.3.3",
+        "pip": "26.0.1",
+        "python-dateutil": "3.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.5.2",
+        "scikit-survival": "0.23.1",
+        "scipy": "1.13.1",
+        "setuptools": "82.0.1",
+        "six": "1.17.0",
+        "threadpoolctl": "3.7.0",
+        "tzdata": "2026.6",
+        "wheel": "0.48.0"
+      },
+      "platform": "macOS-26.6-arm64-arm-64bit",
+      "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]"
+    },
+    "sim": {
+      "installed": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "filelock": "3.19.1",
+        "fsspec": "2025.10.0",
+        "mpmath": "1.3.0",
+        "networkx": "3.2.1",
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "pip": "21.2.4",
+        "python-dateutil": "3.0.0",
+        "pytz": "2026.6",
+        "scipy": "1.13.1",
+        "setuptools": "58.0.4",
+        "six": "1.17.0",
+        "sympy": "1.14.0",
+        "torch": "2.8.0",
+        "typing_extensions": "4.16.0",
+        "tzdata": "2026.6"
+      },
+      "platform": "macOS-26.6-arm64-arm-64bit",
+      "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+      "required": {
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "scipy": "1.13.1",
+        "torch": "2.8.0"
+      }
+    }
+  },
+  "files": {
+    "rework/P6_06B_SIM_EVAL_CONTRACT_r01.py": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+    "rework/P6_06B_SIM_EXECUTION_CANDIDATE_r01.py": "7b64829d86bf12c45557a494d25b1909595d42cf082e9b772dfc6ea337e5b3e6",
+    "rework/P6_06B_SIM_INTEGRATED_TECH_r01.py": "b2538c4dae1c79b0fbf3d5baa90811fa8507179b8e442223c553b4e91a281153",
+    "rework/P6_06B_SIM_TECH_PREFLIGHT_r01.py": "068695ae87dfaf6e572bb45a672b357b4cd136f1020322371a752ed780de63aa",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/LOCAL_R02_VALIDATION_REPORT.json": "15d322e70d0f428f93cddd806ece908958b63b768e1e38e9ad41bc412353a994",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COMPARATOR_ADAPTER_PREFLIGHT_r03.R": "5e898d0249bff2eade899755ee18b40da2e4e0ac1a22f407baa41ae7ddb8aba3",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COMPARATOR_ADAPTER_PREFLIGHT_r03.py": "99f1d08fe661772238c3df5a70b334a304399b264ef8ad717ab124f531706117",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COMPARATOR_SMOKE_r01.py": "713543b0a3ef31891fd2b0ac70e9a8a9099ad76bd1bd8516f43a625024179b09",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COXRTL_DENSITY_CERTIFICATE_r02.py": "9088a11dd17b405d8d60e2f71ea7d5753d737fe5d512061686822e596dbd8f80",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COXRTL_FULL_ADAPTER_r01.R": "7b2491a804b04acdcf35e6ce69e5029952e0e8618077d9d50b0a9ea412740b1a",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COXRTL_FULL_ADAPTER_r01.py": "54cbd1034b922b240bfb99e2da7a36afa4f7bce3eec702c38c32e76c098753f1",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_COXTL_POTL_PREDICTION_BRIDGE_r01.R": "0508b28fa8eac852079429d527d0eebefd93e26ae0056b5345555fea63104fd1",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_EXECUTION_CANDIDATE_r02.py": "5cfc3f9280de861c3c0bf00cdaa57a778a02f8aba5d7dcfb65101167627d60f8",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_EXECUTION_POLICY_DRAFT_r01.md": "74a3a93bc4a2c81f0226c399e65651da66212d9bc2d998d15c50a3283a124690",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_JOINT_PREDICTION_PREFLIGHT_r01.py": "81860f0873c604ea1fcbe7a392f71152dcad0eb1c57dbb5275b91b1460aee9f8",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_06C_SIM_UTILITY_TECH_r01.py": "eff21db0e857dcaaa6efed19d40b8ff1430245c67b55dea6cbbfdf6eb4cc6d09",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_PROTOCOL_06C_SIM_EXECUTION_CANDIDATE_DRAFT_r01.md": "2bc29a001510f35dd610416deb29e50ddcb4286339512ad6bfff9a26d4aaafb7",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/P6_PROTOCOL_06C_SIM_EXECUTION_SPEC_r02.md": "1b98d8fc8c3da3d6d0609ebac2e11eaaed1c30f85344d55d28cc15b8dd4d3e7d",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/README_EXECUTION_RU.md": "9f763c37199daec9f8a9de9ac16381b5a4e7fe6f5ec25294f30c648d2bf4ecfe",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/README_RU.md": "406cf48a84afc7fe7974d4b7bf2d3a3ec3fb93096e80409abf81bf09f0f54e26",
+    "rework/P6_06C_SIM_EXECUTION_CANDIDATE_r02/SHA256SUMS.txt": "f6c4ed559d8a57aad5dbcc127c664245078f7fb5ffc3cc903d3a5b24db865d52"
+  },
+  "joint_review_sha256": "3e86417e74322c523ee8ba1a613dffc2718881878572b4be8cdf49efa0c9b792",
+  "local_timestamp_not_external_preregistration": true,
+  "n_per_cell": 250,
+  "old_evaluation_sha256": "73a4e75f12e31bf60b285ce73db626a3267f47cd3bec1c59353de5e9ec6ac097",
+  "old_freeze_sha256": "5e2b0e7b6b10444347b1f6be6d4f33e659ef8dd8d41e5378d3adfa8c2d8366a3",
+  "old_lock_sha256": "c7825e6ebf1566b8a01c8a33e0e5093cd21705c2f068ed0f0d4faae7137f944a",
+  "old_run": "/Users/elena/P6_NEW_BENCHMARK_RUNS/P6_06B_SIM_SCIENTIFIC_20261209T215557Z_eihens7s",
+  "parent_rehearsal_sha256": "c70bf2588aa972310b2b38963c6f9e314fb00252ceb121a23fa22126eeb8cd3e",
+  "primary": {
+    "cell": "SIM06_005",
+    "method": "M4_UTILITY_GATE",
+    "minimum_paired": 238,
+    "reference": "M0_TUNED_RIDGE"
+  },
+  "registry_sha256": "f5e356a9b0d739ef49253db3b69f170de7b64dddf262ca0b051f37f51c9232ee",
+  "scientific_metrics_computed": false,
+  "seed_audit": {
+    "bootstrap_rows": 540,
+    "known_collisions": 0,
+    "known_old_identifiers": 121192,
+    "limitation": "Known explicit and recovered offsets only; deliberate old-data reuse. Distinct PRNG identities are not proof of output independence.",
+    "new_identifiers": 38040,
+    "planned_roots": 5000
+  },
+  "status": "APPROVED_06C_LOCAL_FREEZE",
+  "technical_review_sha256": "1a3b271a83776b2494ddb4bdf7bdddcbc6fe0b008840cd24347ef67c824ae971",
+  "utc": "2026-12-11T16:38:03.405681+00:00",
+  "vendor": {
+    "POTL_observed_cpp_sha256": "f998112af536445d8e31faad06ccdefc47d6978e535f3a31cf79b6a048c81009",
+    "vendor_files": {
+      "CoxRTL/source/5_calculate_weights.R": "1a9eab346edd0ca97a1ccfd5ef45a76a7270993db3510bdf98ed7879fc8244b8",
+      "CoxRTL/source/7_transfer_learning.R": "218301580b01661c7139d7a559af8e2cc5b277a3a6dff4ad4ebbd9710477e796",
+      "CoxRTL/source/9_density_opt.R": "625f191124699e3daa96fbaa570bb01e772358483c0026666f908a1494f25251",
+      "CoxTL_LGD/source/R/density_opt.R": "5e233b27d6a4827f2ceff6f1e19d763f635efbaa405c9d8fe3dedf44dff29b38",
+      "CoxTL_LGD/source/R/run_CoxTL.R": "25f2fa3ae5e669e8097fe02486c452719739c09aa5b154733f53124035ed036c",
+      "POTL/source/application/EM.cpp": "3fa5782ab303c273787f064e5f79e8900766feabd12a65e624b83400525d0b7e",
+      "POTL/source/application/analysis.R": "1903429f9eee8f681fbf642c47c4ebd8bd2b704eefac9210d76af453a399d49c",
+      "POTL/source/application/gaulag.hpp": "fbe8dd70b185b7bedd358c4dbf090d835f293233619889a92903580a62285426",
+      "POTL/source/application/internal.hpp": "a4f7799915ea43a2cbc6d2e8576e6fea680383f7dfc0ef23511900f4bd6fd52c",
+      "POTL/source/application/metric.hpp": "5172c0549faee1fc787bd84b9f7b6bfa00ac9f716bd59c7965b0967d364aaf82"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+test_01_inner_replays_selected_objective (test_p6_clinical_inner_source_r04.Diagnostics.test_01_inner_replays_selected_objective) ... ok
+test_02_inner_partition (test_p6_clinical_inner_source_r04.Diagnostics.test_02_inner_partition) ... ok
+test_03_budget_mutation_rejected (test_p6_clinical_inner_source_r04.Diagnostics.test_03_budget_mutation_rejected) ... ok
+test_04_outer_outcome_mutation_no_change (test_p6_clinical_inner_source_r04.Diagnostics.test_04_outer_outcome_mutation_no_change) ... ok
+test_05_outer_predictions_do_not_change_inner_fit (test_p6_clinical_inner_source_r04.Diagnostics.test_05_outer_predictions_do_not_change_inner_fit) ... ok
+test_06_inner_query_invariance_fixed_lambda (test_p6_clinical_inner_source_r04.Diagnostics.test_06_inner_query_invariance_fixed_lambda) ... ok
+test_07_reject_inner_overlap (test_p6_clinical_inner_source_r04.Diagnostics.test_07_reject_inner_overlap) ... ok
+test_08_reject_changed_fit (test_p6_clinical_inner_source_r04.Diagnostics.test_08_reject_changed_fit) ... ok
+test_09_reject_changed_routing (test_p6_clinical_inner_source_r04.Diagnostics.test_09_reject_changed_routing) ... ok
+test_10_inner_lock_tamper_and_no_replace (test_p6_clinical_inner_source_r04.Diagnostics.test_10_inner_lock_tamper_and_no_replace) ... ok
+test_11_inner_eval_common_tau_and_gap_mock (test_p6_clinical_inner_source_r04.Diagnostics.test_11_inner_eval_common_tau_and_gap_mock) ... ok
+test_12_missing_support_not_zero_mock (test_p6_clinical_inner_source_r04.Diagnostics.test_12_missing_support_not_zero_mock) ... ok
+test_13_stability_denominators (test_p6_clinical_inner_source_r04.Diagnostics.test_13_stability_denominators) ... ok
+test_14_source_all_five_real_refits (test_p6_clinical_inner_source_r04.Diagnostics.test_14_source_all_five_real_refits) ... ok
+test_15_source_fold_query_invariance (test_p6_clinical_inner_source_r04.Diagnostics.test_15_source_fold_query_invariance) ... ok
+test_16_source_plan_order_invariant (test_p6_clinical_inner_source_r04.Diagnostics.test_16_source_plan_order_invariant) ... ok
+test_17_source_plan_changed_rejected (test_p6_clinical_inner_source_r04.Diagnostics.test_17_source_plan_changed_rejected) ... ok
+test_18_source_outcomes_changed_rejected_mock (test_p6_clinical_inner_source_r04.Diagnostics.test_18_source_outcomes_changed_rejected_mock) ... ok
+test_19_source_eval_mock (test_p6_clinical_inner_source_r04.Diagnostics.test_19_source_eval_mock) ... ok
+test_20_source_missing_fold_not_imputed_mock (test_p6_clinical_inner_source_r04.Diagnostics.test_20_source_missing_fold_not_imputed_mock) ... ok
+test_21_official_reference (test_p6_clinical_inner_source_r04.Diagnostics.test_21_official_reference) ... skipped 'HOLD: scikit-survival 0.23.1 unavailable'
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.941s
+
+OK (skipped=1)

@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ACTUAL_06B_SUPPORT_EVIDENCE_AND_NEW_SYNTHETIC_DIAGNOSTICS_HOLD_EXECUTION",
+  "source_r02_zip_sha256": "3ead10f98991b78387fc5702ca96eb729c8bb794c6f532deb62ea8b86eb41cf4",
+  "actual_06b_zip_sha256": "73a4e75f12e31bf60b285ce73db626a3267f47cd3bec1c59353de5e9ec6ac097",
+  "new_test_pass": 17,
+  "new_test_skip_reference": 1,
+  "r02_regression_pass": 35,
+  "r02_regression_skip_reference": 1,
+  "r01_partial_repeat_pass": 41,
+  "r01_partial_repeat_completed": false,
+  "historical_r01_pass_receipt_preserved": 45,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.10.0+cpu",
+    "scikit-learn": "1.8.0"
+  },
+  "scikit_survival": "NOT_INSTALLED",
+  "real_clinical_fits": 0,
+  "06c_scientific_metrics_accessed": false,
+  "r02_original_files_preserved": true
+}

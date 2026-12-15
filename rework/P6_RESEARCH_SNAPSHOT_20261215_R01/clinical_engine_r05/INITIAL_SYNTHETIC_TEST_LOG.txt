@@ -1,0 +1,72 @@
+test_01_common_annotation_only (__main__.HallmarkTests.test_01_common_annotation_only) ... ok
+test_02_exact_gmt_and_order (__main__.HallmarkTests.test_02_exact_gmt_and_order) ... ok
+test_03_structural_minimum_and_fraction (__main__.HallmarkTests.test_03_structural_minimum_and_fraction) ... ok
+test_04_reference_duplicates_deduplicated (__main__.HallmarkTests.test_04_reference_duplicates_deduplicated) ... ok
+test_05_duplicate_indices_rejected (__main__.HallmarkTests.test_05_duplicate_indices_rejected) ... ok
+test_06_reference_recalculation (__main__.HallmarkTests.test_06_reference_recalculation) ... ok
+test_07_nonfinite_rejected (__main__.HallmarkTests.test_07_nonfinite_rejected) ... ok
+test_08_fold_variability_gate (__main__.HallmarkTests.test_08_fold_variability_gate) ... ok
+test_09_constant_pathway_mask (__main__.HallmarkTests.test_09_constant_pathway_mask) ... ok
+test_10_no_test_variance_reactivation (__main__.HallmarkTests.test_10_no_test_variance_reactivation) ... ok
+test_11_query_batch_invariance (__main__.HallmarkTests.test_11_query_batch_invariance) ... FAIL
+test_12_gene_order (__main__.HallmarkTests.test_12_gene_order) ... ok
+test_13_probe_median_and_ambiguity (__main__.HallmarkTests.test_13_probe_median_and_ambiguity) ... ok
+test_14_missing_unique_mapping (__main__.HallmarkTests.test_14_missing_unique_mapping) ... ok
+test_15_hash_binds_training_rows (__main__.HallmarkTests.test_15_hash_binds_training_rows) ... ok
+test_27_tied_breslow_independent_and_gradient (__main__.ModelTests.test_27_tied_breslow_independent_and_gradient) ... ok
+test_28_torch_tied_loss_and_gradient (__main__.ModelTests.test_28_torch_tied_loss_and_gradient) ... ok
+test_29_source_repeat_and_immutable (__main__.ModelTests.test_29_source_repeat_and_immutable) ... ok
+test_30_inner_fit_and_lambda_grid (__main__.ModelTests.test_30_inner_fit_and_lambda_grid) ... ok
+test_31_all_nontraining_mutations (__main__.ModelTests.test_31_all_nontraining_mutations) ... ok
+test_32_query_alone_and_reverse (__main__.ModelTests.test_32_query_alone_and_reverse) ... ok
+test_33_policy_sign_and_abstain (__main__.ModelTests.test_33_policy_sign_and_abstain) ... ok
+test_34_identity_hard_gate_before_fitting (__main__.ModelTests.test_34_identity_hard_gate_before_fitting) ... ok
+test_35_failed_lambda_fails_task (__main__.ModelTests.test_35_failed_lambda_fails_task) ... ok
+test_36_frozen_source_inactive_mask (__main__.ModelTests.test_36_frozen_source_inactive_mask) ... ok
+test_37_transfer_wrong_budget_rejected (__main__.ModelTests.test_37_transfer_wrong_budget_rejected) ... ok
+test_38_gate_output_matches_policy (__main__.ModelTests.test_38_gate_output_matches_policy) ... ok
+test_16_all_ordered_pairs (__main__.RegistryTests.test_16_all_ordered_pairs) ... ok
+test_17_shared_patient_outside_eligible (__main__.RegistryTests.test_17_shared_patient_outside_eligible) ... ok
+test_18_shared_component_different_literal_ids (__main__.RegistryTests.test_18_shared_component_different_literal_ids) ... ok
+test_19_unresolved_and_missing_clearance (__main__.RegistryTests.test_19_unresolved_and_missing_clearance) ... ok
+test_20_duplicate_lineages_and_cross_tumour (__main__.RegistryTests.test_20_duplicate_lineages_and_cross_tumour) ... ok
+test_21_patient_duplicate_and_floor (__main__.RegistryTests.test_21_patient_duplicate_and_floor) ... ok
+test_22_two_sources_and_full_ensemble (__main__.RegistryTests.test_22_two_sources_and_full_ensemble) ... ok
+test_23_split_partition_and_budget_nested (__main__.RegistryTests.test_23_split_partition_and_budget_nested) ... ok
+test_24_infeasible_retained_and_seed_repeat (__main__.RegistryTests.test_24_infeasible_retained_and_seed_repeat) ... ok
+test_25_budget_binding_no_full_pool (__main__.RegistryTests.test_25_budget_binding_no_full_pool) ... ok
+test_26_twenty_paired_nulls (__main__.RegistryTests.test_26_twenty_paired_nulls) ... ok
+
+======================================================================
+FAIL: test_11_query_batch_invariance (__main__.HallmarkTests.test_11_query_batch_invariance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/p6_clinical_r06_engine_work/test_p6_clinical_r06.py", line 92, in test_11_query_batch_invariance
+    np.testing.assert_array_equal(z[0],a.transform(q,GENES)[0]); np.testing.assert_array_equal(z[0],a.transform(q[:1],GENES)[0]); np.testing.assert_array_equal(z[::-1],a.transform(self.x[::-1],GENES))
+                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 15 / 50 (30%)
+Max absolute difference among violations: 4.4408921e-16
+Max relative difference among violations: 6.41418898e-14
+ ACTUAL: array([ 1.198221e+00,  7.885536e-01,  4.804708e-01,  1.349107e-01,
+        8.076140e-01,  5.234888e-01,  1.879550e-01,  1.298165e-03,
+       -2.505870e-01, -3.240359e-01, -4.532815e-01, -4.908038e-02,...
+ DESIRED: array([ 1.198221e+00,  7.885536e-01,  4.804708e-01,  1.349107e-01,
+        8.076140e-01,  5.234888e-01,  1.879550e-01,  1.298165e-03,
+       -2.505870e-01, -3.240359e-01, -4.532815e-01, -4.908038e-02,...
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.832s
+
+FAILED (failures=1)

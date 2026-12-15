@@ -1,0 +1,100 @@
+{
+  "status": "PASS_SYNTHETIC_TRANSFORM_EVIDENCE_HOLD_CLINICAL_LOCK",
+  "archive_sha256": "7b62381d69768f389edfb5a245958d9f464178f88291d28dfe34bf5a1084d2a4",
+  "source_sha256": {
+    "scripts/04c0_freeze_conservative_ibs_feasibility_amendment.py": "c8099bfa57d171b86643d69a240da8c0b4ffd04b0e19c18df605f939738e715b",
+    "scripts/04c_run_classical_premise_test.py": "9534b5cd3a5f126ec73622c0a4e3570ea1d3b944026de1d538b63b46606bdd0f",
+    "scripts/04c_run_classical_premise_test_v2.py": "21a52322de6727ab7408dde8bba81a582aed9994877bc0308ef75217ef14d75f",
+    "scripts/04c_run_classical_premise_test_v3.py": "76deefaea942ab29cc19e93da550f55ef16c0deb25488568d0928e4b946d41d8"
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "tests": [
+    {
+      "test": "identical_AST_12_functions_across_3_versions",
+      "status": "PASS"
+    },
+    {
+      "test": "train_gene_statistics",
+      "status": "PASS"
+    },
+    {
+      "test": "test_only_variable_gene_excluded",
+      "status": "PASS"
+    },
+    {
+      "test": "independent_reference_train_scores",
+      "status": "PASS"
+    },
+    {
+      "test": "heldout_covariate_mutation_50_scores",
+      "status": "PASS"
+    },
+    {
+      "test": "single_sample_vs_batch",
+      "status": "PASS"
+    },
+    {
+      "test": "test_row_permutation",
+      "status": "PASS"
+    },
+    {
+      "test": "training_coverage_9_rejected_even_if_test_variable",
+      "status": "PASS"
+    },
+    {
+      "test": "training_coverage_10_accepted",
+      "status": "PASS"
+    },
+    {
+      "test": "constant_pathway_sd_fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "gene_transformer_training_only",
+      "status": "PASS"
+    },
+    {
+      "test": "inner_fold_transform_isolation",
+      "status": "PASS"
+    },
+    {
+      "test": "probe_median_sample_local",
+      "status": "PASS"
+    },
+    {
+      "test": "CORAL_training_only_inputs",
+      "status": "PASS"
+    },
+    {
+      "test": "B0_fixed_split_outcome_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "B0_heldout_covariate_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "B4_fixed_split_outcome_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "B4_heldout_covariate_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "B2_heldout_covariate_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "B3_heldout_covariate_mutation",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Synthetic fixed split only; no scikit-survival evaluator, full CV run, source 03b, historical contracts or real patient data."
+}

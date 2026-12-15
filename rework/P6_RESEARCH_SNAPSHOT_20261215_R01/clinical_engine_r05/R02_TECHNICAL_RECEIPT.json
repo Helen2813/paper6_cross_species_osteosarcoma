@@ -1,0 +1,40 @@
+{
+  "clinical_approval": false,
+  "environment_receipt_sha256": "a4342032b5e1544d6edc47cc9faeea4cbb427a752c28e79da10960f46c53b1dd",
+  "historical_evaluation_archive_expected_sha256": "73a4e75f12e31bf60b285ce73db626a3267f47cd3bec1c59353de5e9ec6ac097",
+  "historical_evaluation_source_sha256": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+  "historical_gate_support_actual_audit": "HOLD_MISSING_HISTORICAL_EVALUATION_EXPORT",
+  "host_security_clearance": false,
+  "logs": {
+    "R02_INITIAL_TEST_LOG.txt": "65957ff210fc8ffa29acfdf1ae2bd9a08b784987defb643b7a7cc6dd9f3879b5",
+    "R02_R01_REGRESSION_LOG.txt": "a17c0b1454d62569a7dc1432bebc72b0da2827123263b0f1cdad0c344d591d00"
+  },
+  "new_scientific_simulation_fits": 0,
+  "official_sksurv_test": "HOLD_NOT_INSTALLED",
+  "original_evaluator_local_fixture_subchecks": {
+    "analytic": 18,
+    "reference": 0,
+    "registry_analysis": 6
+  },
+  "p3_hierarchy_frozen": false,
+  "r01_archive_sha256": "b50662fdb4066bac0cebff42c57f6340be16b52bacfdbf74606a634d0f8745a8",
+  "r01_regression_tests_passed": 45,
+  "r02_reference_tests_skipped": 1,
+  "r02_tests_passed": 35,
+  "r06_sha256": "02b0d576e534dceaef57ab64ca8d0b579a1603075109d41f2bc88fa6d2470fdd",
+  "real_clinical_fits": 0,
+  "source_files": {
+    "P6_06B_SIM_EVAL_CONTRACT_r01.py": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+    "p6_06b_gate_support_audit.py": "8d599ac3dbd270efee0d1203eed0e4bcdff1a6e0ecbdd17abafe159ab9f4cfdb",
+    "p6_clinical_aggregate_candidate.py": "0e08ba4f159cfef966282eb2137c9890d71d88bf7926d4ae064781b81e4790ea",
+    "p6_clinical_calibration_candidate.py": "224df2d5bd63085803df735b0c608c290ae59ffee7425c5039cc45fcf9ddfc66",
+    "p6_clinical_candidate_workflow.py": "8b44090a5a01972297a49a7e2f1e5ecd5db489dc3df5beebc43a3430afca1e72",
+    "p6_clinical_core.py": "7e639ba03b6e2a8745f3c428b89812fa3aa7fc2cc1155dc2a07066f20b831344",
+    "p6_clinical_eval_candidate.py": "355534569dc57c6e3c4aadea28e91c7e65f9f3e37e6a7ac3ca97b81e648d338a",
+    "p6_clinical_models.py": "a6a998d05d025588180936d1d571eeefe82b877e982a0341c44a05ca788384e8",
+    "p6_clinical_prediction_lock_candidate.py": "1ec171f7f1aa3d585b77966a4043e88045a9a8abb20d868d0630324c01f73397",
+    "test_p6_clinical_r06.py": "b6e661dfd18c86b82e2666122b05569fdf09fb6f8444b66772d32f63853dca58",
+    "test_p6_clinical_r06_eval.py": "11c24dd24db490c1f66c818b7862bd78a9f5958e34dd04062187e052d959051a"
+  },
+  "status": "PASS_SYNTHETIC_EVAL_AND_AGGREGATION_HOLD_OFFICIAL_REFERENCE_CLINICAL_FITS"
+}
