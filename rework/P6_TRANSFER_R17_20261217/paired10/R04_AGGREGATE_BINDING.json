@@ -1,0 +1,26 @@
+{
+  "candidate_counts": {
+    "ALL_CLEAN_70": {
+      "censored": 32,
+      "donors": 70,
+      "events": 38
+    },
+    "PDAC_58": {
+      "censored": 26,
+      "donors": 58,
+      "events": 32
+    },
+    "PDAC_SOURCE_STRICT_52": {
+      "censored": 22,
+      "donors": 52,
+      "events": 30
+    },
+    "PDAC_SOURCE_STRICT_BOTH_REPORTED_45": {
+      "censored": 19,
+      "donors": 45,
+      "events": 26
+    }
+  },
+  "clinical_authorization": false,
+  "review_sha256": "d28a38631f514d75683d202d44955966b58a0c2ed20e36b05e64134a0d5259ca"
+}

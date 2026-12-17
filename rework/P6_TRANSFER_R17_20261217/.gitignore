@@ -1,0 +1,14 @@
+__pycache__/
+*.so
+*.npz
+bank/
+extra/
+runs/
+report/
+local/
+*.sha256
+*.log
+*.part
+*.tmp
+R16.csv
+R16_sample_size.*

@@ -1,0 +1,367 @@
+{
+  "au": {
+    "ALL_CLEAN_70": {
+      "budgets": {
+        "10": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            18,
+            18
+          ]
+        },
+        "150": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "20": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            37,
+            37
+          ]
+        },
+        "40": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "80": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "FULL_POOL": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            56,
+            56
+          ]
+        }
+      },
+      "censored": 32,
+      "donors": 70,
+      "events": 38,
+      "folds_per_budget": 50
+    },
+    "PDAC_58": {
+      "budgets": {
+        "10": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            18,
+            18
+          ]
+        },
+        "150": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "20": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            36,
+            36
+          ]
+        },
+        "40": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "80": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "FULL_POOL": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            46,
+            47
+          ]
+        }
+      },
+      "censored": 26,
+      "donors": 58,
+      "events": 32,
+      "folds_per_budget": 50
+    },
+    "PDAC_SOURCE_STRICT_52": {
+      "budgets": {
+        "10": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            17,
+            17
+          ]
+        },
+        "150": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "20": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            35,
+            35
+          ]
+        },
+        "40": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "80": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "FULL_POOL": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            40,
+            44
+          ]
+        }
+      },
+      "censored": 22,
+      "donors": 52,
+      "events": 30,
+      "folds_per_budget": 50
+    },
+    "PDAC_SOURCE_STRICT_BOTH_REPORTED_45": {
+      "budgets": {
+        "10": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            17,
+            17
+          ]
+        },
+        "150": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "20": {
+          "all_fold_support": false,
+          "necessary_support_folds": 47,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 3,
+            "INSUFFICIENT_EVENTS": 3,
+            "RELIABILITY_OUTER_N_LT8": 3
+          },
+          "training_pair_range": [
+            34,
+            35
+          ]
+        },
+        "40": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "80": {
+          "all_fold_support": false,
+          "necessary_support_folds": 0,
+          "reasons": {
+            "INNER_RELIABILITY_OR_EVENT_SUPPORT": 50,
+            "INSUFFICIENT_EVENTS": 50,
+            "RELIABILITY_OUTER_N_LT8": 50
+          },
+          "training_pair_range": null
+        },
+        "FULL_POOL": {
+          "all_fold_support": true,
+          "necessary_support_folds": 50,
+          "reasons": {},
+          "training_pair_range": [
+            33,
+            38
+          ]
+        }
+      },
+      "censored": 19,
+      "donors": 45,
+      "events": 26,
+      "folds_per_budget": 50
+    }
+  },
+  "mats": {
+    "A04": {
+      "bytes": 33307803,
+      "features": 15034,
+      "header": "d8c973d069b0a5324a959f6c12c733a016a9018ec99b270104bde1f6c3e667d4",
+      "name": "S003_A04_DUAL_CODING_STRICT_PROBE_MEDIAN_LOG2_PROBES",
+      "rows": 269,
+      "sha256": "9050792e9d0d7e4937d354d614f33a06f3d624f3e039a6baa1826509c6ff7fe9"
+    },
+    "H02": {
+      "bytes": 33415972,
+      "features": 15079,
+      "header": "cd2c6b62745ec6ecce50b472cbf86ebde2ca6ea2859a8e6fd5168b5da04a65d3",
+      "name": "S003_H02_EXPANDED_DUAL_CODING_STRICT_PROBE_MEDIAN_LOG2_PROBES",
+      "rows": 269,
+      "sha256": "dc70a3bb5d707bec9264dcfe821d7890c91c4643d50fa90af44fbdccd1a4d3df"
+    },
+    "R00": {
+      "bytes": 5559910,
+      "features": 47358,
+      "header": "e9859ae29750b42cd6b00457fa229a53ed91e27aa4bf4a67d9d1dd206db58c5d",
+      "name": "S005_LITERAL_NORMALIZED",
+      "rows": 92,
+      "sha256": "c7f8afa0e836af0c8908dd377b5b31e3deac403c5a85b6c84557ee8ce5cb3d1b"
+    }
+  },
+  "parents": {
+    "BUDGET_PREFLIGHT_R01": "f05e1d011f2227b2e7c9aad808e92cc191e926c332a33cd723fd40cc62163f40",
+    "FULL_EXPRESSION": "5cacc0d4535c4f05991a4541c4a5fc64d85951ce3e7d73fe27fa2eab598c14fd",
+    "HUMAN": "2cd7b90b2d1a4ab9bc8ecc1b5d361a7a68a9be72a8ac0151220f58576dad3cec",
+    "ORTHOLOGY": "4ce19f97c2b266faacc9d425088dbbc3d6a4d3f8f784a06aef667058cb6a99f1",
+    "STRATA_BUDGET": "d28a38631f514d75683d202d44955966b58a0c2ed20e36b05e64134a0d5259ca"
+  },
+  "pins": {
+    "LOCAL_AU_STRATA_BUDGET_REGISTRY.json": "8ddd9318b4eff3c3f5323c3571d80dbee23ea9b86278e42fa9b039246f44536e",
+    "LOCAL_PAIR_BUDGET_REGISTRY.json": "96fa53eb41005d316676b3c06ce7d46ff3ffc523c55145ed771c1c88b9ef62da",
+    "LOCAL_PAIR_ROSTER.json": "e1a5de1073a9b72dd2b39995c578b28612938c25a897a162750ec7d95c871ee5",
+    "LOCAL_PROFILE_EVIDENCE.json": "b1cd8e03e2041af59907e8e2f4fb6eae296ea4f8bc45a983e2cb91bf3358dc0e",
+    "LOCAL_SOURCE_STRATA.json": "af9af83890ce4afedcd9baa62afabc956ee4bb30f33fd6c4eda9830c12940197",
+    "S003_A04_DUAL_CODING_STRICT_PROBE_MEDIAN_LOG2_PROBES.tsv.gz": "9050792e9d0d7e4937d354d614f33a06f3d624f3e039a6baa1826509c6ff7fe9",
+    "S003_H02_EXPANDED_DUAL_CODING_STRICT_PROBE_MEDIAN_LOG2_PROBES.tsv.gz": "dc70a3bb5d707bec9264dcfe821d7890c91c4643d50fa90af44fbdccd1a4d3df",
+    "S005_LITERAL_NORMALIZED.tsv.gz": "c7f8afa0e836af0c8908dd377b5b31e3deac403c5a85b6c84557ee8ce5cb3d1b"
+  },
+  "strata": [
+    {
+      "assembly": "GRCh37",
+      "gene_model": "Ensembl",
+      "normalization": "FPKM http://www.nature.com/nbt/journal/v28/n5/full/nbt.1621.html",
+      "platform": "Illumina HiSeq",
+      "project": "OV-AU",
+      "stratum_id": "S001",
+      "type": "exp_seq"
+    },
+    {
+      "assembly": "",
+      "gene_model": "RefSeq",
+      "normalization": "Lumi using bgAdjust.affy quantile log2 http://www.bioconductor.org/packages/2.12/bioc/html/lumi.html",
+      "platform": "Illumina HumanHT-12 v4.0 beadchip",
+      "project": "PACA-AU",
+      "stratum_id": "S003",
+      "type": "exp_array"
+    },
+    {
+      "assembly": "GRCh37",
+      "gene_model": "Ensembl",
+      "normalization": "FPKM http://www.nature.com/nbt/journal/v28/n5/full/nbt.1621.html",
+      "platform": "Illumina HiSeq",
+      "project": "PACA-AU",
+      "stratum_id": "S005",
+      "type": "exp_seq"
+    },
+    {
+      "assembly": "GRCh37",
+      "gene_model": "Ensembl",
+      "normalization": "Cufflinks2.0.2 http://tophat.cbcb.umd.edu",
+      "platform": "Illumina GA sequencing",
+      "project": "PACA-CA",
+      "stratum_id": "S007",
+      "type": "exp_seq"
+    },
+    {
+      "assembly": "GRCh37",
+      "gene_model": "Ensembl",
+      "normalization": "Cufflinks http://cufflinks.cbcb.umd.edu",
+      "platform": "Illumina HiSeq",
+      "project": "PACA-CA",
+      "stratum_id": "S009",
+      "type": "exp_seq"
+    },
+    {
+      "assembly": "GRCh37",
+      "gene_model": "Ensembl",
+      "normalization": "Cufflinks2.0.2 http://tophat.cbcb.umd.edu",
+      "platform": "Illumina HiSeq",
+      "project": "PACA-CA",
+      "stratum_id": "S011",
+      "type": "exp_seq"
+    }
+  ]
+}

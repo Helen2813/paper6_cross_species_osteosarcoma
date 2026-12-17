@@ -1,0 +1,12 @@
+{
+  "P6_06B_SIM_EVAL_CONTRACT_r01.py": "026ffb93c9ea63cd3262dce2c99c8801dd06104faa1cc9a0f2590bbf7b2151e8",
+  "p6_clinical_calibration_candidate.py": "224df2d5bd63085803df735b0c608c290ae59ffee7425c5039cc45fcf9ddfc66",
+  "p6_clinical_core.py": "7e639ba03b6e2a8745f3c428b89812fa3aa7fc2cc1155dc2a07066f20b831344",
+  "p6_clinical_eval_candidate.py": "355534569dc57c6e3c4aadea28e91c7e65f9f3e37e6a7ac3ca97b81e648d338a",
+  "p6_clinical_generalization_candidate.py": "a03641bcf2996ccbbcdb72d292cd014f77aecbd20ab91e3ca652ad808c6b1f14",
+  "p6_clinical_models.py": "a6a998d05d025588180936d1d571eeefe82b877e982a0341c44a05ca788384e8",
+  "p6_clinical_prediction_lock_candidate.py": "1ec171f7f1aa3d585b77966a4043e88045a9a8abb20d868d0630324c01f73397",
+  "p6_clinical_probability_r08.py": "843f96e27c69e25b9d7a1dcf8c2bf38fe9d510c63c37b678d043ff4389970905",
+  "p6_reliability_paired_candidate.py": "baddf2458f7f55b744783fb764f5ded53223925332e4735df069540f32da0bb1",
+  "test_reliability_candidate.py": "4224e955287b3c1b933a7eb437c48f653c94e9677874fff365aa19e75c7dd980"
+}
